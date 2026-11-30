@@ -1,62 +1,22 @@
 [
   {
-    "nom": "Comme des Garçons Homme X NEW BALANCE",
-    "marque": "Comme des Garçons Homme",
-    "prix": "311,99 €",
-    "image_url": "https://img.bstn.com/card-default/comme-des-garcons-homme/comme-des-garcons-homme-x-new-balance-hr-k101-w26-1-0360073/HR-K101-W26-1/HR-K101-W26-1-03.jpg",
-    "lien_produit": "https://www.bstn.com/eu_fr/p/comme-des-garcons-homme-x-new-balance-hr-k101-w26-1-0360073",
-    "lien_affilie": "https://www.awin1.com/cread.php?awinmid=104979&awinaffid=2855487&p=https%3A%2F%2Fwww.bstn.com%2Feu_fr%2Fp%2Fcomme-des-garcons-homme-x-new-balance-hr-k101-w26-1-0360073",
-    "date": "2026-11-27",
-    "couleur": ""
-  },
-  {
-    "nom": "Jordan 4 Retro Og (Td) 'Bred'",
-    "marque": "Jordan",
-    "prix": "69,99 €",
-    "image_url": "https://img.bstn.com/card-default/jordan/jordan-jordan-4-retro-og-td-bred-ix4880-001-0361215/IX4880-001/IX4880-001-03.jpg",
-    "lien_produit": "https://www.bstn.com/eu_fr/r/jordan-jordan-4-retro-og-td-bred-ix4880-001-0361215",
-    "lien_affilie": "https://www.awin1.com/cread.php?awinmid=104979&awinaffid=2855487&p=https%3A%2F%2Fwww.bstn.com%2Feu_fr%2Fr%2Fjordan-jordan-4-retro-og-td-bred-ix4880-001-0361215",
-    "date": "2026-11-27",
-    "couleur": ""
-  },
-  {
-    "nom": "Air Jordan 4 Retro Og 'Bred'",
-    "marque": "Jordan",
-    "prix": "209,99 €",
-    "image_url": "https://img.bstn.com/card-default/jordan/jordan-air-jordan-4-retro-og-ix8180-001-0361225/IX8180-001/IX8180-001-03.jpg",
-    "lien_produit": "https://www.bstn.com/eu_fr/r/jordan-air-jordan-4-retro-og-ix8180-001-0361225",
-    "lien_affilie": "https://www.awin1.com/cread.php?awinmid=104979&awinaffid=2855487&p=https%3A%2F%2Fwww.bstn.com%2Feu_fr%2Fr%2Fjordan-air-jordan-4-retro-og-ix8180-001-0361225",
-    "date": "2026-11-27",
-    "couleur": ""
-  },
-  {
-    "nom": "Nike REJUVEN8 RUN 4X4 SP",
-    "marque": "Nike",
-    "prix": "139,99 €",
-    "image_url": "https://img.bstn.com/card-default/nike/nike-rejuven8-run-4x4-sp-iu3143-200-0368314/IU3143-200/IU3143-200-03.jpg",
-    "lien_produit": "https://www.bstn.com/eu_fr/p/nike-rejuven8-run-4x4-sp-iu3143-200-0368314",
-    "lien_affilie": "https://www.awin1.com/cread.php?awinmid=104979&awinaffid=2855487&p=https%3A%2F%2Fwww.bstn.com%2Feu_fr%2Fp%2Fnike-rejuven8-run-4x4-sp-iu3143-200-0368314",
-    "date": "2026-11-27",
-    "couleur": ""
-  },
-  {
-    "nom": "asics x Dime GEL-SD-LYTE",
+    "nom": "asics GEL-KAYANO 12.1",
     "marque": "asics",
-    "prix": "199,99 €",
-    "image_url": "https://img.bstn.com/card-default/asics/asics-x-dime-gel-sd-lyte-1203b167-020-0358323/1203B167-020/1203B167-020-03.jpg",
-    "lien_produit": "https://www.bstn.com/eu_fr/p/asics-x-dime-gel-sd-lyte-1203b167-020-0358323",
-    "lien_affilie": "https://www.awin1.com/cread.php?awinmid=104979&awinaffid=2855487&p=https%3A%2F%2Fwww.bstn.com%2Feu_fr%2Fp%2Fasics-x-dime-gel-sd-lyte-1203b167-020-0358323",
-    "date": "2026-11-28",
+    "prix": "179,99 €",
+    "image_url": "https://img.bstn.com/card-default/asics/asics-gel-kayano-12-1-1203b250-001-0368778/1203B250-001/1203B250-001-03.jpg",
+    "lien_produit": "https://www.bstn.com/eu_fr/p/asics-gel-kayano-12-1-1203b250-001-0368778",
+    "lien_affilie": "https://www.awin1.com/cread.php?awinmid=104979&awinaffid=2855487&p=https%3A%2F%2Fwww.bstn.com%2Feu_fr%2Fp%2Fasics-gel-kayano-12-1-1203b250-001-0368778",
+    "date": "2026-12-01",
     "couleur": ""
   },
   {
-    "nom": "Adidas x METALWOOD ADIPOWER CLIMAPROOF BOA GOLF",
-    "marque": "Adidas",
-    "prix": "189,99 €",
-    "image_url": "https://img.bstn.com/card-default/adidas/adidas-x-metalwood-adipower-climaproof-boa-golf-kj0451-0357197/KJ0451/KJ0451-03.jpg",
-    "lien_produit": "https://www.bstn.com/eu_fr/p/adidas-x-metalwood-adipower-climaproof-boa-golf-kj0451-0357197",
-    "lien_affilie": "https://www.awin1.com/cread.php?awinmid=104979&awinaffid=2855487&p=https%3A%2F%2Fwww.bstn.com%2Feu_fr%2Fp%2Fadidas-x-metalwood-adipower-climaproof-boa-golf-kj0451-0357197",
-    "date": "2026-11-29",
+    "nom": "asics GEL-STRATUS MC",
+    "marque": "asics",
+    "prix": "119,99 €",
+    "image_url": "https://img.bstn.com/card-default/asics/asics-gel-stratus-mc-1203b479-001-0368779/1203B479-001/1203B479-001-03.jpg",
+    "lien_produit": "https://www.bstn.com/eu_fr/p/asics-gel-stratus-mc-1203b479-001-0368779",
+    "lien_affilie": "https://www.awin1.com/cread.php?awinmid=104979&awinaffid=2855487&p=https%3A%2F%2Fwww.bstn.com%2Feu_fr%2Fp%2Fasics-gel-stratus-mc-1203b479-001-0368779",
+    "date": "2026-12-01",
     "couleur": ""
   },
   {
@@ -72,7 +32,7 @@
   {
     "nom": "Adidas Stan Smith",
     "marque": "Adidas",
-    "prix": "97,99 €",
+    "prix": "139,99 €",
     "image_url": "https://img.bstn.com/card-default/adidas/adidas-stan-smith-id1385-0313959/ID1385/ID1385-03.jpg",
     "lien_produit": "https://www.bstn.com/eu_fr/p/adidas-stan-smith-id1385-0313959",
     "lien_affilie": "https://www.awin1.com/cread.php?awinmid=104979&awinaffid=2855487&p=https%3A%2F%2Fwww.bstn.com%2Feu_fr%2Fp%2Fadidas-stan-smith-id1385-0313959",
@@ -100,12 +60,12 @@
     "couleur": ""
   },
   {
-    "nom": "Saucony GRID JAZZ 9",
-    "marque": "Saucony",
-    "prix": "239,99 €",
-    "image_url": "https://img.bstn.com/card-default/saucony/saucony-grid-jazz-9-s71047-1-0368657/S71047-1/S71047-1-03.jpg",
-    "lien_produit": "https://www.bstn.com/eu_fr/p/saucony-grid-jazz-9-s71047-1-0368657",
-    "lien_affilie": "https://www.awin1.com/cread.php?awinmid=104979&awinaffid=2855487&p=https%3A%2F%2Fwww.bstn.com%2Feu_fr%2Fp%2Fsaucony-grid-jazz-9-s71047-1-0368657",
+    "nom": "Adidas ZX 8000 'MADE IN GERMANY'",
+    "marque": "Adidas",
+    "prix": "199,99 €",
+    "image_url": "https://img.bstn.com/card-default/adidas/adidas-zx-8000-made-in-germany-kz8466-0366851/KZ8466/KZ8466-03.jpg",
+    "lien_produit": "https://www.bstn.com/eu_fr/p/adidas-zx-8000-made-in-germany-kz8466-0366851",
+    "lien_affilie": "https://www.awin1.com/cread.php?awinmid=104979&awinaffid=2855487&p=https%3A%2F%2Fwww.bstn.com%2Feu_fr%2Fp%2Fadidas-zx-8000-made-in-germany-kz8466-0366851",
     "date": "2026-12-04",
     "couleur": ""
   },
@@ -127,6 +87,16 @@
     "lien_produit": "https://www.bstn.com/eu_fr/p/vans-lx-old-skool-36-pearlized-vn000e8vizq1-0362265",
     "lien_affilie": "https://www.awin1.com/cread.php?awinmid=104979&awinaffid=2855487&p=https%3A%2F%2Fwww.bstn.com%2Feu_fr%2Fp%2Fvans-lx-old-skool-36-pearlized-vn000e8vizq1-0362265",
     "date": "2026-12-10",
+    "couleur": ""
+  },
+  {
+    "nom": "Adidas ANTHONY EDWARDS 3 - DOCTOR DOOM",
+    "marque": "Adidas",
+    "prix": "149,99 €",
+    "image_url": "https://img.bstn.com/card-default/adidas/adidas-anthony-edwards-3-doctor-doom-hp4158-0366816/HP4158/HP4158-03.jpg",
+    "lien_produit": "https://www.bstn.com/eu_fr/p/adidas-anthony-edwards-3-doctor-doom-hp4158-0366816",
+    "lien_affilie": "https://www.awin1.com/cread.php?awinmid=104979&awinaffid=2855487&p=https%3A%2F%2Fwww.bstn.com%2Feu_fr%2Fp%2Fadidas-anthony-edwards-3-doctor-doom-hp4158-0366816",
+    "date": "2026-12-11",
     "couleur": ""
   },
   {
