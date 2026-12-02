@@ -109,6 +109,16 @@
           "name": "Footshop",
           "url": "https://www.dpbolvw.net/click-100169928-13502434?sid=IX6986-047&url=https://releases.footshop.com/air-jordan-3-retro-middle-east-DPeWHKIBhkDru117hGwy",
           "price": "230€"
+        },
+        {
+          "name": "Patta",
+          "url": "https://assets.ikhnaie.link/click.html?wgcampaignid=1455575&wgprogramid=299060&clickref=Air-Jordan-3-Retro-MIDDLE-EAST-IX6986-047&wgtarget=https://fr.patta.nl/products/nike-air-jordan-3-retro-og-soft-pearl-pomegranate-mink-brown-lt",
+          "price": "230€"
+        },
+        {
+          "name": "Geturbrick",
+          "url": "https://geturbrick.com/products/jordan-3-retro-middle-east?variant=56030700274001&utm_source=whentocop&utm_medium=geturbrick-IX6986-047-wtc-tech",
+          "price": "1105€"
         }
       ],
       "silhouette": "Air Jordan 3"
@@ -1270,6 +1280,11 @@
           "name": "Geturbrick",
           "url": "https://geturbrick.com/products/nike-air-max-goadome-low-foam-sp-black-dark-smoke-grey?variant=55894352626001",
           "price": "490€"
+        },
+        {
+          "name": "Sevenstore",
+          "url": "https://sevenstore.prf.hn/click/camref:1011l3Ndsh/pubref:IV7693-001/destination:https%3A%2F%2Fwww.sevenstore.com%2Ffootwear-categories%2Fsneakers%2Fnike-black-goadome-low-foam-sp%2F",
+          "price": "200€"
         }
       ],
       "colorway": "Black/Smoke/Grey"
@@ -1312,6 +1327,11 @@
           "name": "Geturbrick",
           "url": "https://geturbrick.com/products/nike-air-bakin-varsity-royal-2026?variant=55535489384785&utm_source=whentocop&utm_medium=geturbrick-IQ5365-400-wtc-tech",
           "price": "275€"
+        },
+        {
+          "name": "Slam Jam",
+          "url": "https://www.dpbolvw.net/click-100169928-15439353?sid=IQ5365-400&url=https://slamjam.com/en-fr/products/nike-footwear-nike-air-bakin-high-sp-blue-j378542",
+          "price": "160€"
         }
       ],
       "colorway": "Varsity Royal"
@@ -1364,9 +1384,71 @@
           "name": "Geturbrick",
           "url": "https://geturbrick.com/products/nike-air-bakin-triple-black?variant=55894344270161&utm_source=whentocop&utm_medium=geturbrick-IQ5365-001-wtc-tech",
           "price": "275€"
+        },
+        {
+          "name": "Slam Jam",
+          "url": "https://www.dpbolvw.net/click-100169928-15439353?sid=IQ5365-001&url=https://slamjam.com/en-fr/products/nike-footwear-nike-air-bakin-high-sp-black-j378695",
+          "price": "160€"
+        },
+        {
+          "name": "4Elementos",
+          "url": "https://www.awin1.com/pclick.php?p=47004850830&a=737541&m=124828&clickref=IQ5365-001",
+          "price": "160€"
         }
       ],
       "colorway": "Black"
+    },
+    {
+      "id": "new-balance-1890t-silver-metallic-concrete-u189090u",
+      "slug": "new-balance-1890t-silver-metallic-concrete-u189090u",
+      "featured": false,
+      "year": 2026,
+      "sku": "U189090U",
+      "title": "New Balance 1890T Silver Metallic Concrete",
+      "brand": "New Balance",
+      "date": "2026-12-03",
+      "date_display": "3 décembre 2026",
+      "price": 190,
+      "image_url": "/images/U189090U.webp",
+      "wtc_url": "https://www.whentocop.fr/drops/new-balance-1890t-silver-metallic-concrete-u189090u",
+      "retailers": [
+        {
+          "name": "SVD",
+          "url": "https://assets.ikhnaie.link/click.html?wgcampaignid=1455575&wgprogramid=305963&clickref=U189090U&wgtarget=https://www.sivasdescalzo.com/fr/p/new-balance-1890t-silver-u189090u",
+          "price": "190€"
+        },
+        {
+          "name": "Slam Jam",
+          "url": "https://www.dpbolvw.net/click-100169928-15439353?sid=U189090U&url=https://slamjam.com/en-fr/products/new-balance-footwear-u189090u-grey-j359275",
+          "price": "190€"
+        }
+      ]
+    },
+    {
+      "id": "new-balance-1890t-black-dark-silver-metallic-u18902da",
+      "slug": "new-balance-1890t-black-dark-silver-metallic-u18902da",
+      "featured": false,
+      "year": 2026,
+      "sku": "U18902DA",
+      "title": "New Balance 1890T Black Dark Silver Metallic",
+      "brand": "New Balance",
+      "date": "2026-12-03",
+      "date_display": "3 décembre 2026",
+      "price": 190,
+      "image_url": "/images/U18902DA.webp",
+      "wtc_url": "https://www.whentocop.fr/drops/new-balance-1890t-black-dark-silver-metallic-u18902da",
+      "retailers": [
+        {
+          "name": "SVD",
+          "url": "https://assets.ikhnaie.link/click.html?wgcampaignid=1455575&wgprogramid=305963&clickref=U18902DA&wgtarget=https://www.sivasdescalzo.com/fr/p/new-balance-1890t-black-u18902da",
+          "price": "190€"
+        },
+        {
+          "name": "Slam Jam",
+          "url": "https://www.dpbolvw.net/click-100169928-15439353?sid=U18902DA&url=https://slamjam.com/en-fr/products/new-balance-footwear-u18902da-black-j359264",
+          "price": "190€"
+        }
+      ]
     },
     {
       "id": "asics-gel-sj33-black-dusted-brown-1203b209-001",
@@ -1495,6 +1577,11 @@
           "name": "Asphaltgold",
           "url": "https://assets.ikhnaie.link/click.html?wgcampaignid=1455575&wgprogramid=300900&clickref=S71047-1&wgtarget=https://www.asphaltgold.com/fr/products/saucony-x-westside-gunn-grid-jazz-9-red-red",
           "price": "240€"
+        },
+        {
+          "name": "Patta",
+          "url": "https://assets.ikhnaie.link/click.html?wgcampaignid=1455575&wgprogramid=299060&clickref=Westside-Gunn-x-Saucony-Grid-Jazz-9-HEELMATIC-S71047-1&wgtarget=https://fr.patta.nl/products/saucony-grid-jazz-9-red",
+          "price": "240€"
         }
       ]
     },
@@ -1583,6 +1670,11 @@
           "name": "The Streets",
           "url": "https://www.tkqlhce.com/click-100169928-15369409?url=https%3A%2F%2Fwww.thestreets.fr%2Fair-jordan-1-low-quai-54-hq0764-001",
           "price": "106€"
+        },
+        {
+          "name": "Slam Jam",
+          "url": "https://www.dpbolvw.net/click-100169928-15439353?sid=HQ0764&url=https://slamjam.com/en-fr/products/adidas-footwear-samba-invincible-beige-j373850",
+          "price": "140€"
         }
       ],
       "silhouette": "Adidas Samba",
@@ -1621,6 +1713,11 @@
           "name": "Footpatrol",
           "url": "https://www.awin1.com/pclick.php?p=46843963126&a=737541&m=5824&clickref=HQ0763",
           "price": "144€"
+        },
+        {
+          "name": "Slam Jam",
+          "url": "https://www.dpbolvw.net/click-100169928-15439353?sid=HQ0763&url=https://slamjam.com/en-fr/products/adidas-footwear-samba-invincible-brown-j373849",
+          "price": "140€"
         }
       ],
       "silhouette": "Adidas Samba"
@@ -1707,7 +1804,8 @@
           "url": "https://www.dpbolvw.net/click-100169928-13502434?url=https%3A%2F%2Fwww.footshop.eu%2Fen%2Fwomen-s-sneakers%2F574558-nike-shox-z-calistra-vast-grey-vast-grey-pencil-point.html%3Fsize%3D33",
           "price": "140€"
         }
-      ]
+      ],
+      "colorway": "Grey"
     },
     {
       "id": "asics-gel-sj33-electric-indigo-cacao-1203b209-400",
@@ -1743,7 +1841,8 @@
           "url": "https://prf.hn/click/camref:1101lBWP9/creativeref:1101l48913/destination:https%3A%2F%2Fwww.asics.com%2Ffr%2Ffr-fr%2Fgel-sj33%2Fp%2F1203B209-400.html%3Fsize%3D14%26amp%3Bwidth%3DStandard",
           "price": "150€"
         }
-      ]
+      ],
+      "colorway": "Indigo"
     },
     {
       "id": "solefly-air-jordan-5-retro-og-black-aurora-green-iu0734-001",
@@ -1798,6 +1897,16 @@
           "name": "Nike SNKRS",
           "url": "https://www.awin1.com/cread.php?awinmid=16328&awinaffid=737541&clickref=IU0734-001&ued=https%3A%2F%2Fwww.nike.com%2Ffr%2Flaunch%2Ft%2Fair-jordan-5-retro-og-solefly-anthracite-and-aurora-green",
           "price": "225€"
+        },
+        {
+          "name": "Patta",
+          "url": "https://assets.ikhnaie.link/click.html?wgcampaignid=1455575&wgprogramid=299060&clickref=SoleFly-x-Air-Jordan-5-Retro-OG-Black-Aurora-Green-IU0734-001&wgtarget=https://fr.patta.nl/products/solefly-x-air-jordan-5-retro-og-sp-black-aurora-green",
+          "price": "225€"
+        },
+        {
+          "name": "Slam Jam",
+          "url": "https://www.dpbolvw.net/click-100169928-15439353?sid=IU0734-001&url=https://slamjam.com/en-fr/products/nike-jordan-footwear-air-jordan-5-retro-og-x-solefly-black-j373743",
+          "price": "225€"
         }
       ],
       "silhouette": "Air Jordan 5",
@@ -1851,10 +1960,51 @@
           "name": "Nike SNKRS",
           "url": "https://www.awin1.com/cread.php?awinmid=16328&awinaffid=737541&clickref=HJ6779-002&ued=https%3A%2F%2Fwww.nike.com%2Ffr%2Flaunch%2Ft%2Fair-jordan-10-black-and-dark-concord-snkrs",
           "price": "210€"
+        },
+        {
+          "name": "BSTN",
+          "url": "https://www.awin1.com/cread.php?awinmid=104979&awinaffid=2855487&clickref=HJ6779-002&ued=https%3A%2F%2Fwww.bstn.com%2Feu_fr%2Fp%2Fjordan-air-jordan-10-retro-black-and-dark-concord-hj6779-002-0360914",
+          "price": "210€"
+        },
+        {
+          "name": "Slam Jam",
+          "url": "https://www.dpbolvw.net/click-100169928-15439353?sid=HJ6779-002&url=https://slamjam.com/en-fr/products/nike-jordan-footwear-air-jordan-10-retro-light-steel-grey-black-j378747",
+          "price": "210€"
         }
       ],
       "silhouette": "Air Jordan 10"
+    },
+    {
+      "id": "social-status-air-jordan-1-low-og-sashiko-iu4982-600",
+      "slug": "social-status-air-jordan-1-low-og-sashiko-iu4982-600",
+      "featured": false,
+      "year": 2026,
+      "sku": "IU4982-600",
+      "title": "Social Status x Air Jordan 1 Low OG Sashiko",
+      "brand": "Air Jordan",
+      "date": "2026-12-05",
+      "date_display": "5 décembre 2026",
+      "price": 160,
+      "image_url": "/images/IU4982-600.webp",
+      "wtc_url": "https://www.whentocop.fr/drops/social-status-air-jordan-1-low-og-sashiko-iu4982-600",
+      "retailers": [
+        {
+          "name": "Footshop",
+          "url": "https://www.dpbolvw.net/click-100169928-13502434?sid=IU4982-600&url=https://releases.footshop.com/air-jordan-1-low-og-x-social-status-Jw2cLKIBhkDru117umli",
+          "price": "160€"
+        },
+        {
+          "name": "Patta",
+          "url": "https://assets.ikhnaie.link/click.html?wgcampaignid=1455575&wgprogramid=299060&clickref=Social-Status-x-Air-Jordan-1-Low-OG-SASHIKO-IU4982-600&wgtarget=https://fr.patta.nl/products/air-jordan-1-low-og-x-social-status-varsity-red-black-sail-game-royal",
+          "price": "160€"
+        },
+        {
+          "name": "Afew",
+          "url": "https://assets.ikhnaie.link/click.html?wgcampaignid=1455575&wgprogramid=10319&clickref=IU4982-600&wgtarget=https://en.afew-store.com/products/air-jordan-x-social-status-1-low-og-varsity-red-black-sail-game-royal",
+          "price": "160€"
+        }
+      ]
     }
   ],
-  "generated_at": "2026-12-01T01:12:40.971185Z"
+  "generated_at": "2026-12-02T01:12:08.908139Z"
 }
