@@ -119,6 +119,11 @@
           "name": "Geturbrick",
           "url": "https://geturbrick.com/products/jordan-3-retro-middle-east?variant=56030700274001&utm_source=whentocop&utm_medium=geturbrick-IX6986-047-wtc-tech",
           "price": "1105€"
+        },
+        {
+          "name": "Nike SNKRS",
+          "url": "https://www.awin1.com/cread.php?awinmid=16328&awinaffid=737541&clickref=IX6986-047&ued=https%3A%2F%2Fwww.nike.com%2Ffr%2Flaunch%2Ft%2Fair-jordan-3-air-jordan-3-retro-shillitna",
+          "price": "230€"
         }
       ],
       "silhouette": "Air Jordan 3"
@@ -1285,6 +1290,11 @@
           "name": "Sevenstore",
           "url": "https://sevenstore.prf.hn/click/camref:1011l3Ndsh/pubref:IV7693-001/destination:https%3A%2F%2Fwww.sevenstore.com%2Ffootwear-categories%2Fsneakers%2Fnike-black-goadome-low-foam-sp%2F",
           "price": "200€"
+        },
+        {
+          "name": "Slam Jam",
+          "url": "https://www.dpbolvw.net/click-100169928-15439353?sid=IV7693-001&url=https://slamjam.com/en-fr/products/nike-footwear-nike-goadome-low-sp-black-j378746",
+          "price": "200€"
         }
       ],
       "colorway": "Black/Smoke/Grey"
@@ -1422,7 +1432,8 @@
           "url": "https://www.dpbolvw.net/click-100169928-15439353?sid=U189090U&url=https://slamjam.com/en-fr/products/new-balance-footwear-u189090u-grey-j359275",
           "price": "190€"
         }
-      ]
+      ],
+      "colorway": "Silver"
     },
     {
       "id": "new-balance-1890t-black-dark-silver-metallic-u18902da",
@@ -1447,6 +1458,59 @@
           "name": "Slam Jam",
           "url": "https://www.dpbolvw.net/click-100169928-15439353?sid=U18902DA&url=https://slamjam.com/en-fr/products/new-balance-footwear-u18902da-black-j359264",
           "price": "190€"
+        }
+      ],
+      "colorway": "Black/Silver"
+    },
+    {
+      "id": "new-balance-1890t-black-magnet-u18908mt",
+      "slug": "new-balance-1890t-black-magnet-u18908mt",
+      "featured": false,
+      "year": 2026,
+      "sku": "U18908MT",
+      "title": "New Balance 1890T Black Magnet",
+      "brand": "New Balance",
+      "date": "2026-12-03",
+      "date_display": "3 décembre 2026",
+      "price": 190,
+      "image_url": "/images/U18908MT.webp",
+      "wtc_url": "https://www.whentocop.fr/drops/new-balance-1890t-black-magnet-u18908mt",
+      "retailers": [
+        {
+          "name": "Slam Jam",
+          "url": "https://www.dpbolvw.net/click-100169928-15439353?sid=U18908MT&url=https://slamjam.com/en-fr/products/new-balance-footwear-u18908mt-black-j359274",
+          "price": "190€"
+        }
+      ]
+    },
+    {
+      "id": "molly-mae-x-adidas-superstar-latte-kh8707",
+      "slug": "molly-mae-x-adidas-superstar-latte-kh8707",
+      "featured": false,
+      "year": 2026,
+      "sku": "KH8707",
+      "title": "Molly-Mae x adidas Superstar Latte",
+      "brand": "Adidas",
+      "date": "2026-12-03",
+      "date_display": "3 décembre 2026",
+      "price": 120,
+      "image_url": "/images/KH8707.webp",
+      "wtc_url": "https://www.whentocop.fr/drops/molly-mae-x-adidas-superstar-latte-kh8707",
+      "retailers": [
+        {
+          "name": "Adidas",
+          "url": "https://www.awin1.com/cread.php?awinmid=77010&awinaffid=737541&clickref=KH8707&ued=https%3A%2F%2Fwww.adidas.fr%2Fchaussure-superstar-ii-latte-molly-mae%2FKH8707.html",
+          "price": "120€"
+        },
+        {
+          "name": "JD Sports",
+          "url": "https://www.awin1.com/cread.php?awinmid=7322&awinaffid=737541&clickref=Molly-Mae-x-adidas-Superstar-Latte-KH8707&ued=https%3A%2F%2Fwww.jdsports.fr%2Ffemme%2Fchaussures-femme%2Fmarque%2Fadidas%2F%3Ffacet-new%3Dlatest%26sort%3Dlatest",
+          "price": "120€"
+        },
+        {
+          "name": "Geturbrick",
+          "url": "https://geturbrick.com/products/adidas-superstar-ii-cream-white-earth-strata-womens?variant=55201928413521&utm_source=whentocop&utm_medium=geturbrick-KH8707-wtc-tech",
+          "price": "200€"
         }
       ]
     },
@@ -1482,6 +1546,11 @@
         {
           "name": "Afew",
           "url": "https://assets.ikhnaie.link/click.html?wgcampaignid=1455575&wgprogramid=10319&clickref=1203B209-001&wgtarget=https://en.afew-store.com/products/asics-gel-sj33-black-dusted-brown",
+          "price": "150€"
+        },
+        {
+          "name": "FootDistrict",
+          "url": "https://assets.ikhnaie.link/click.html?wgcampaignid=1455575&wgprogramid=11969&clickref=1203B209-001&wgtarget=https://footdistrict.com/fr/products/asics-gel-sj33-001-black-and-dusted-brown-1203b209-001",
           "price": "150€"
         }
       ],
@@ -1582,6 +1651,21 @@
           "name": "Patta",
           "url": "https://assets.ikhnaie.link/click.html?wgcampaignid=1455575&wgprogramid=299060&clickref=Westside-Gunn-x-Saucony-Grid-Jazz-9-HEELMATIC-S71047-1&wgtarget=https://fr.patta.nl/products/saucony-grid-jazz-9-red",
           "price": "240€"
+        },
+        {
+          "name": "FootDistrict",
+          "url": "https://assets.ikhnaie.link/click.html?wgcampaignid=1455575&wgprogramid=11969&clickref=S71047-1&wgtarget=https://footdistrict.com/fr/products/saucony-x-westside-gunn-grid-jazz-9-red-s71047-1",
+          "price": "240€"
+        },
+        {
+          "name": "SNS",
+          "url": "https://www.dpbolvw.net/click-100169928-17152884?sid=S710471&url=https://sneakersnstuff.com/en-eu/products/saucony-grid-jazz-9-x-westside-gunn-heelmatic-s71047-1",
+          "price": "240€"
+        },
+        {
+          "name": "Suppa",
+          "url": "https://assets.ikhnaie.link/click.html?wgcampaignid=1455575&wgprogramid=13499&product=1&wglinkid=4899094&productid=204743.16&productname=x+WESTSIDE+GUNN+Grid+Jazz+9+-+48&wgtarget=https://www.suppastore.com/de/product/saucony-x-westside-gunn-grid-jazz-9-s71047-1?source=webgains&siteid=1455575&utm_source=webgains",
+          "price": "240€"
         }
       ]
     },
@@ -1627,6 +1711,11 @@
         {
           "name": "Suppa",
           "url": "https://assets.ikhnaie.link/click.html?wgcampaignid=1455575&wgprogramid=13499&product=1&wglinkid=4899094&productid=204670.15&productname=ZX+8000+%E2%80%93+Made+in+Germany+-+46+2%2F3&wgtarget=https://www.suppastore.com/de/product/adidas-zx-8000-made-in-germany-kz8466?source=webgains&siteid=1455575&utm_source=webgains",
+          "price": "200€"
+        },
+        {
+          "name": "END",
+          "url": "https://www.endclothing.com/en-eu/products/adidas-zx-8000-made-in-germany-sneaker-kz8466",
           "price": "200€"
         }
       ],
@@ -1675,6 +1764,11 @@
           "name": "Slam Jam",
           "url": "https://www.dpbolvw.net/click-100169928-15439353?sid=HQ0764&url=https://slamjam.com/en-fr/products/adidas-footwear-samba-invincible-beige-j373850",
           "price": "140€"
+        },
+        {
+          "name": "END",
+          "url": "https://www.endclothing.com/en-eu/products/adidas-x-invincible-samba-sneaker-hq0764",
+          "price": "140€"
         }
       ],
       "silhouette": "Adidas Samba",
@@ -1717,6 +1811,11 @@
         {
           "name": "Slam Jam",
           "url": "https://www.dpbolvw.net/click-100169928-15439353?sid=HQ0763&url=https://slamjam.com/en-fr/products/adidas-footwear-samba-invincible-brown-j373849",
+          "price": "140€"
+        },
+        {
+          "name": "END",
+          "url": "https://www.endclothing.com/en-eu/products/adidas-x-invincible-samba-sneaker-hq0763",
           "price": "140€"
         }
       ],
@@ -1845,6 +1944,84 @@
       "colorway": "Indigo"
     },
     {
+      "id": "nike-book-2-christmas-io7943-600",
+      "slug": "nike-book-2-christmas-io7943-600",
+      "featured": false,
+      "year": 2026,
+      "sku": "IO7943-600",
+      "title": "Nike Book 2 Christmas",
+      "brand": "Nike",
+      "date": "2026-12-04",
+      "date_display": "4 décembre 2026",
+      "price": 150,
+      "image_url": "/images/IO7943-600.webp",
+      "wtc_url": "https://www.whentocop.fr/drops/nike-book-2-christmas-io7943-600",
+      "retailers": [
+        {
+          "name": "Geturbrick",
+          "url": "https://geturbrick.com/products/nike-book-2-christmas?variant=55888214950225&utm_source=whentocop&utm_medium=geturbrick-IO7943-600-wtc-tech",
+          "price": "285€"
+        }
+      ]
+    },
+    {
+      "id": "nike-sabrina-4-wmns-christmas-iq0849-600",
+      "slug": "nike-sabrina-4-wmns-christmas-iq0849-600",
+      "featured": false,
+      "year": 2026,
+      "sku": "IQ0849-600",
+      "title": "Nike Sabrina 4 WMNS Christmas",
+      "brand": "Nike",
+      "date": "2026-12-04",
+      "date_display": "4 décembre 2026",
+      "price": 140,
+      "image_url": "/images/IQ0849-600.webp",
+      "wtc_url": "https://www.whentocop.fr/drops/nike-sabrina-4-wmns-christmas-iq0849-600",
+      "retailers": []
+    },
+    {
+      "id": "nike-lebron-xxiv-the-gifted-io8205-300",
+      "slug": "nike-lebron-xxiv-the-gifted-io8205-300",
+      "featured": false,
+      "year": 2026,
+      "sku": "IO8205-300",
+      "title": "Nike LeBron XXIV The Gifted",
+      "brand": "Nike",
+      "date": "2026-12-04",
+      "date_display": "4 décembre 2026",
+      "price": 200,
+      "image_url": "/images/IO8205-300.webp",
+      "wtc_url": "https://www.whentocop.fr/drops/nike-lebron-xxiv-the-gifted-io8205-300",
+      "retailers": [
+        {
+          "name": "Geturbrick",
+          "url": "https://geturbrick.com/products/nike-lebron-24-christmas?variant=55888149840209&utm_source=whentocop&utm_medium=geturbrick-IO8205-300-wtc-tech",
+          "price": "535€"
+        }
+      ]
+    },
+    {
+      "id": "nike-kd19-christmas-io8107-300",
+      "slug": "nike-kd19-christmas-io8107-300",
+      "featured": false,
+      "year": 2026,
+      "sku": "IO8107-300",
+      "title": "Nike KD19 Christmas",
+      "brand": "Nike",
+      "date": "2026-12-04",
+      "date_display": "4 décembre 2026",
+      "price": 160,
+      "image_url": "/images/IO8107-300.webp",
+      "wtc_url": "https://www.whentocop.fr/drops/nike-kd19-christmas-io8107-300",
+      "retailers": [
+        {
+          "name": "Geturbrick",
+          "url": "https://geturbrick.com/products/nike-kd-19-christmas?variant=56030627823953&utm_source=whentocop&utm_medium=geturbrick-IO8107-300-wtc-tech",
+          "price": "950€"
+        }
+      ]
+    },
+    {
       "id": "solefly-air-jordan-5-retro-og-black-aurora-green-iu0734-001",
       "slug": "solefly-air-jordan-5-retro-og-black-aurora-green-iu0734-001",
       "featured": false,
@@ -1970,6 +2147,16 @@
           "name": "Slam Jam",
           "url": "https://www.dpbolvw.net/click-100169928-15439353?sid=HJ6779-002&url=https://slamjam.com/en-fr/products/nike-jordan-footwear-air-jordan-10-retro-light-steel-grey-black-j378747",
           "price": "210€"
+        },
+        {
+          "name": "END",
+          "url": "https://www.endclothing.com/en-eu/products/air-jordan-10-retro-sneaker-hj6779-002",
+          "price": "210€"
+        },
+        {
+          "name": "SNS",
+          "url": "https://www.dpbolvw.net/click-100169928-17152884?sid=JORDAN-Air-Jordan-10-Retro-“Sacramento”&url=https://sneakersnstuff.com/en-eu/products/jordan-air-jordan-10-retro-hj6779-002",
+          "price": "210€"
         }
       ],
       "silhouette": "Air Jordan 10"
@@ -2003,8 +2190,9 @@
           "url": "https://assets.ikhnaie.link/click.html?wgcampaignid=1455575&wgprogramid=10319&clickref=IU4982-600&wgtarget=https://en.afew-store.com/products/air-jordan-x-social-status-1-low-og-varsity-red-black-sail-game-royal",
           "price": "160€"
         }
-      ]
+      ],
+      "silhouette": "Air Jordan 1"
     }
   ],
-  "generated_at": "2026-12-02T01:12:08.908139Z"
+  "generated_at": "2026-12-03T01:11:35.433300Z"
 }
