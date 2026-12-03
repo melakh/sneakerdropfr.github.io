@@ -1,61 +1,11 @@
 [
   {
-    "nom": "asics GEL-KAYANO 12.1",
-    "marque": "asics",
-    "prix": "179,99 €",
-    "image_url": "https://img.bstn.com/card-default/asics/asics-gel-kayano-12-1-1203b250-001-0368778/1203B250-001/1203B250-001-03.jpg",
-    "lien_produit": "https://www.bstn.com/eu_fr/p/asics-gel-kayano-12-1-1203b250-001-0368778",
-    "lien_affilie": "https://www.awin1.com/cread.php?awinmid=104979&awinaffid=2855487&p=https%3A%2F%2Fwww.bstn.com%2Feu_fr%2Fp%2Fasics-gel-kayano-12-1-1203b250-001-0368778",
-    "date": "2026-12-01",
-    "couleur": ""
-  },
-  {
-    "nom": "asics GEL-STRATUS MC",
-    "marque": "asics",
-    "prix": "119,99 €",
-    "image_url": "https://img.bstn.com/card-default/asics/asics-gel-stratus-mc-1203b479-001-0368779/1203B479-001/1203B479-001-03.jpg",
-    "lien_produit": "https://www.bstn.com/eu_fr/p/asics-gel-stratus-mc-1203b479-001-0368779",
-    "lien_affilie": "https://www.awin1.com/cread.php?awinmid=104979&awinaffid=2855487&p=https%3A%2F%2Fwww.bstn.com%2Feu_fr%2Fp%2Fasics-gel-stratus-mc-1203b479-001-0368779",
-    "date": "2026-12-01",
-    "couleur": ""
-  },
-  {
-    "nom": "Adidas ZX TRAXION 1000",
-    "marque": "Adidas",
-    "prix": "159,99 €",
-    "image_url": "https://img.bstn.com/card-default/adidas/adidas-zx-traxion-1000-kz8695-0357182/KZ8695/KZ8695-03.jpg",
-    "lien_produit": "https://www.bstn.com/eu_fr/p/adidas-zx-traxion-1000-kz8695-0357182",
-    "lien_affilie": "https://www.awin1.com/cread.php?awinmid=104979&awinaffid=2855487&p=https%3A%2F%2Fwww.bstn.com%2Feu_fr%2Fp%2Fadidas-zx-traxion-1000-kz8695-0357182",
-    "date": "2026-12-01",
-    "couleur": ""
-  },
-  {
-    "nom": "Adidas Stan Smith",
-    "marque": "Adidas",
-    "prix": "139,99 €",
-    "image_url": "https://img.bstn.com/card-default/adidas/adidas-stan-smith-id1385-0313959/ID1385/ID1385-03.jpg",
-    "lien_produit": "https://www.bstn.com/eu_fr/p/adidas-stan-smith-id1385-0313959",
-    "lien_affilie": "https://www.awin1.com/cread.php?awinmid=104979&awinaffid=2855487&p=https%3A%2F%2Fwww.bstn.com%2Feu_fr%2Fp%2Fadidas-stan-smith-id1385-0313959",
-    "date": "2026-12-01",
-    "couleur": ""
-  },
-  {
-    "nom": "Adidas Samba LX Freizeit",
-    "marque": "Adidas",
-    "prix": "149,99 €",
-    "image_url": "https://img.bstn.com/card-default/adidas/adidas-samba-lx-freizeit-jq9407-0345689/JQ9407/JQ9407-03.jpg",
-    "lien_produit": "https://www.bstn.com/eu_fr/p/adidas-samba-lx-freizeit-jq9407-0345689",
-    "lien_affilie": "https://www.awin1.com/cread.php?awinmid=104979&awinaffid=2855487&p=https%3A%2F%2Fwww.bstn.com%2Feu_fr%2Fp%2Fadidas-samba-lx-freizeit-jq9407-0345689",
-    "date": "2026-12-01",
-    "couleur": ""
-  },
-  {
-    "nom": "Nike AIR BAKIN HIGH SP",
-    "marque": "Nike",
-    "prix": "159,99 €",
-    "image_url": "https://img.bstn.com/card-default/nike/nike-air-bakin-high-sp-iq5365-001-0367999/IQ5365-001/IQ5365-001-03.jpg",
-    "lien_produit": "https://www.bstn.com/eu_fr/p/nike-air-bakin-high-sp-iq5365-001-0367999",
-    "lien_affilie": "https://www.awin1.com/cread.php?awinmid=104979&awinaffid=2855487&p=https%3A%2F%2Fwww.bstn.com%2Feu_fr%2Fp%2Fnike-air-bakin-high-sp-iq5365-001-0367999",
+    "nom": "Saucony x Westside Gunn GRID JAZZ 9",
+    "marque": "Saucony",
+    "prix": "239,99 €",
+    "image_url": "https://img.bstn.com/card-default/saucony/saucony-x-westside-gunn-grid-jazz-9-s71047-1-0368657/S71047-1/S71047-1-03.jpg",
+    "lien_produit": "",
+    "lien_affilie": "",
     "date": "2026-12-03",
     "couleur": ""
   },
@@ -67,6 +17,16 @@
     "lien_produit": "https://www.bstn.com/eu_fr/p/adidas-zx-8000-made-in-germany-kz8466-0366851",
     "lien_affilie": "https://www.awin1.com/cread.php?awinmid=104979&awinaffid=2855487&p=https%3A%2F%2Fwww.bstn.com%2Feu_fr%2Fp%2Fadidas-zx-8000-made-in-germany-kz8466-0366851",
     "date": "2026-12-04",
+    "couleur": ""
+  },
+  {
+    "nom": "Air Jordan 10 Retro 'Black And Dark Concord'",
+    "marque": "Jordan",
+    "prix": "209,99 €",
+    "image_url": "https://img.bstn.com/card-default/jordan/jordan-air-jordan-10-retro-black-and-dark-concord-hj6779-002-0360914/HJ6779-002/HJ6779-002-03.jpg",
+    "lien_produit": "https://www.bstn.com/eu_fr/p/jordan-air-jordan-10-retro-black-and-dark-concord-hj6779-002-0360914",
+    "lien_affilie": "https://www.awin1.com/cread.php?awinmid=104979&awinaffid=2855487&p=https%3A%2F%2Fwww.bstn.com%2Feu_fr%2Fp%2Fjordan-air-jordan-10-retro-black-and-dark-concord-hj6779-002-0360914",
+    "date": "2026-12-05",
     "couleur": ""
   },
   {
