@@ -1549,6 +1549,16 @@
         "name": "FootDistrict",
         "url": "https://assets.ikhnaie.link/click.html?wgcampaignid=1455575&wgprogramid=11969&clickref=1203B209-001&wgtarget=https://footdistrict.com/fr/products/asics-gel-sj33-001-black-and-dusted-brown-1203b209-001",
         "price": "150€"
+      },
+      {
+        "name": "Slam Jam",
+        "url": "https://www.dpbolvw.net/click-100169928-15439353?sid=1203B209-001&url=https://slamjam.com/en-fr/products/asics-footwear-gel-sj33-black-j374543",
+        "price": "150€"
+      },
+      {
+        "name": "Solebox",
+        "url": "https://www.awin1.com/cread.php?awinmid=20964&awinaffid=2855487&ued=https%3A%2F%2Fwww.solebox.com%2Ffr-fr%2Fp%2Fasics-sportstyle-gel-sj33-multicolore-107992",
+        "price": "150€"
       }
     ],
     "colorway": "Black/Brown"
@@ -1595,6 +1605,21 @@
       {
         "name": "Urbanstar",
         "url": "https://www.dpbolvw.net/click-100169928-15786901?sid=JA0247001&url=https://www.urbanstaroma.com/fr/products/uomo-nike-air-force-1-01-wtc-ja0247-1742976",
+        "price": "150€"
+      },
+      {
+        "name": "43einhalb",
+        "url": "https://www.awin1.com/cread.php?awinmid=125690&awinaffid=737541&clickref=JA0247-001&ued=https%3A%2F%2Fwww.43einhalb.com%2Ffr%2Fp%2Fnike-air-force-1-mtlc-platinum-metallic-silver-black-1522181",
+        "price": "150€"
+      },
+      {
+        "name": "Solebox",
+        "url": "https://www.awin1.com/cread.php?awinmid=20964&awinaffid=2855487&clickref=Nike-Air-Force-1-´01-QS-\"Metallic-Platinum\"&ued=https%3A%2F%2Fwww.solebox.com%2Ffr-fr%2Fp%2Fnike-air-force-1-01-qs-metallic-platinum-argent-140058",
+        "price": "150€"
+      },
+      {
+        "name": "Slam Jam",
+        "url": "https://www.anrdoezrs.net/click-100169928-15439353?url=https%3A%2F%2Fslamjam.com%2Fen-fr%2Fproducts%2Fnike-footwear-air-force-1-01-qs-grey-j373335",
         "price": "150€"
       }
     ],
@@ -1871,6 +1896,11 @@
         "name": "Offspring",
         "url": "https://click.linksynergy.com/deeplink?id=Nt67yr1xdJU&mid=50689&murl=https://www.offspring.co.uk/view/product/offspring_catalog/5,20/4142719627&u1=IR1944-102",
         "price": "190€"
+      },
+      {
+        "name": "Asphaltgold",
+        "url": "https://assets.ikhnaie.link/click.html?wgcampaignid=1455575&wgprogramid=300900&clickref=IR1944-102&wgtarget=https://www.asphaltgold.com/fr/products/nike-air-max-95-big-bubble-sail-metallic-silver-total-orange-1",
+        "price": "190€"
       }
     ],
     "silhouette": "Air Max 95",
@@ -1963,6 +1993,11 @@
         "name": "Geturbrick",
         "url": "https://geturbrick.com/products/nike-book-2-christmas?variant=55888214950225&utm_source=whentocop&utm_medium=geturbrick-IO7943-600-wtc-tech",
         "price": "285€"
+      },
+      {
+        "name": "Nike",
+        "url": "https://www.awin1.com/cread.php?awinmid=16328&awinaffid=737541&clickref=IO7943600&ued=https%3A%2F%2Fwww.nike.com%2Ffr%2Ft%2Fchaussure-de-basket-book-2-christmas-lnWZu3Tz%2FIO7943-600",
+        "price": "150€"
       }
     ]
   },
@@ -1979,7 +2014,13 @@
     "price": 140,
     "image_url": "/images/IQ0849-600.webp",
     "wtc_url": "https://www.whentocop.fr/drops/nike-sabrina-4-wmns-christmas-iq0849-600",
-    "retailers": []
+    "retailers": [
+      {
+        "name": "Nike",
+        "url": "https://www.awin1.com/cread.php?awinmid=16328&awinaffid=737541&clickref=IQ0849600&ued=https%3A%2F%2Fwww.nike.com%2Ffr%2Ft%2Fchaussure-de-basket-sabrina-4-christmas-3ss4naNB%2FIQ0849-600",
+        "price": "140€"
+      }
+    ]
   },
   {
     "id": "nike-lebron-xxiv-the-gifted-io8205-300",
@@ -1999,6 +2040,11 @@
         "name": "Geturbrick",
         "url": "https://geturbrick.com/products/nike-lebron-24-christmas?variant=55888149840209&utm_source=whentocop&utm_medium=geturbrick-IO8205-300-wtc-tech",
         "price": "535€"
+      },
+      {
+        "name": "Nike",
+        "url": "https://www.awin1.com/cread.php?awinmid=16328&awinaffid=737541&clickref=IO8205300&ued=https%3A%2F%2Fwww.nike.com%2Ffr%2Ft%2Fchaussure-de-basket-lebron-xxiv-the-gifted-pB4AXfxe%2FIO8205-300",
+        "price": "200€"
       }
     ]
   },
@@ -2020,6 +2066,11 @@
         "name": "Geturbrick",
         "url": "https://geturbrick.com/products/nike-kd-19-christmas?variant=56030627823953&utm_source=whentocop&utm_medium=geturbrick-IO8107-300-wtc-tech",
         "price": "950€"
+      },
+      {
+        "name": "Nike",
+        "url": "https://www.awin1.com/cread.php?awinmid=16328&awinaffid=737541&clickref=IO8107300&ued=https%3A%2F%2Fwww.nike.com%2Ffr%2Ft%2Fchaussure-de-basket-kd19-christmas-JRyrJHZd%2FIO8107-300",
+        "price": "160€"
       }
     ]
   },
