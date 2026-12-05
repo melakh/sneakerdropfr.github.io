@@ -536,10 +536,27 @@ def hide_incomplete():
     except Exception:
         pass
 
+    banned = ("stockx", "goat", "limited resell", "klekt", "restocks", "laced", "stadium goods",
+              "flight club", "alias", "bump", "geturbrick")
+
+    def strip(v):
+        rets = v.get("retailers")
+        if not isinstance(rets, list) or not rets:
+            return v
+        keep = [r for r in rets if not (isinstance(r, dict) and any(
+            b in (str(r.get("name") or "") + " " + str(r.get("url") or "")).lower() for b in banned))]
+        if len(keep) == len(rets):
+            return v
+        if not keep:
+            blocked.add(v.get("id"))
+        return dict(v, retailers=keep)
+
     def clean(x):
         if isinstance(x, list):
             out = []
             for v in x:
+                if isinstance(v, dict) and v.get("id"):
+                    v = strip(v)
                 if isinstance(v, dict) and v.get("id") and (_incomplete(v) or v["id"] in blocked):
                     blocked.add(v["id"]); continue
                 out.append(clean(v))
