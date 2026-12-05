@@ -54,6 +54,19 @@ def _load_manual_retailers() -> dict:
 
 MANUAL_RETAILERS: dict = _load_manual_retailers()
 
+# Revendeurs bannis : jamais affichés sur les fiches (prix retail uniquement)
+BANNED_RESELLERS = ("stockx", "goat", "limited resell", "klekt", "restocks", "laced", "stadium goods",
+                    "flight club", "alias", "bump", "geturbrick")
+
+def _is_banned(rt) -> bool:
+    t = (str(rt.get("name") or "") + " " + str(rt.get("url") or "")).lower() if isinstance(rt, dict) else ""
+    return any(b in t for b in BANNED_RESELLERS)
+
+def strip_banned(r: dict) -> dict:
+    if isinstance(r, dict) and isinstance(r.get("retailers"), list):
+        return dict(r, retailers=[rt for rt in r["retailers"] if not _is_banned(rt)])
+    return r
+
 
 def build_awin_url(destination_url: str) -> str | None:
     """Construit un lien Awin si le domaine est actif dans affiliate_mapping.json.
@@ -1137,14 +1150,14 @@ def main() -> int:
     args = ap.parse_args()
 
     with open(RELEASES_PATH, "r", encoding="utf-8") as f:
-        releases = json.load(f)
+        releases = [strip_banned(r) for r in json.load(f)]
 
     # Charger releases_past.json pour enrichir all_releases (similar_products)
     past_releases = []
     if os.path.exists(RELEASES_PAST_PATH):
         try:
             with open(RELEASES_PAST_PATH, "r", encoding="utf-8") as f:
-                past_releases = json.load(f)
+                past_releases = [strip_banned(r) for r in json.load(f)]
         except Exception:
             past_releases = []
     all_releases = releases + past_releases
