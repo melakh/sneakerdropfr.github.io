@@ -346,8 +346,14 @@ def retailers_html(r: dict) -> str:
                 '</div>'
             )
         elif len(set(retail_vals)) > 1:
-            # Plusieurs retailers retail avec prix différents : afficher le min
+            # Prix retail = prix officiel de la paire (ou le plus fréquent), jamais le plus cher des magasins
+            official = parse_price_val(r.get('price'))
+            if not official:
+                official = max(set(retail_vals), key=lambda v: (retail_vals.count(v), -v))
+            retail_max = official
             best_val = retail_min
+            if round(best_val) >= round(official):
+                return ''
             best_name = next(n for n,v in retail_prices if v == best_val)
             return (
                 '<div class="price-comparator">'
