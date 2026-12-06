@@ -606,6 +606,13 @@ def add_theme_everywhere():
     """Au déploiement (dossier de travail, sans commit) : mode nuit sur toutes les pages.
     Ajoute si besoin le script commun du thème, les styles sombres et un bouton flottant."""
     n_js = n_css = n_btn = 0
+    import hashlib
+    def _ver(f):
+        try:
+            return hashlib.md5(open(os.path.join(ROOT, f), "rb").read()).hexdigest()[:8]
+        except Exception:
+            return "1"
+    VER = {f: _ver(f) for f in ("assets/js/common.js", "assets/js/theme.js", "assets/css/dark.css", "assets/js/dark-fix.js")}
     for dp, dns, fns in os.walk(ROOT):
         rel = os.path.relpath(dp, ROOT)
         if rel.split(os.sep)[0] in ("images", ".git", "node_modules", "scripts", ".github"):
@@ -630,8 +637,13 @@ def add_theme_everywhere():
             if not top and "assets/css/shared.css" not in s and "assets/css/dark.css" not in s:
                 head_add += '<link rel="stylesheet" href="/assets/css/dark.css" />'
                 n_css += 1
+            if "assets/js/dark-fix.js" not in s:
+                head_add += '<script src="/assets/js/dark-fix.js" defer></script>'
             if head_add:
                 s = re.sub(r"(<head[^>]*>)", lambda m: m.group(1) + head_add, s, count=1)
+            # Version des fichiers communs : le navigateur recharge la dernière version
+            for f, v in VER.items():
+                s = re.sub(r'(["\'(])/' + re.escape(f) + r'(\?v=[0-9a-f]+)?(["\')])', lambda m: m.group(1) + "/" + f + "?v=" + v + m.group(3), s)
             has = 'id="theme-toggle"' in s
             if (not has or os.path.relpath(path, ROOT) == "restocks.html") and 'id="theme-toggle-fab"' not in s and 'class="sdf-theme-fab"' not in s:
                 fab = THEME_FAB if not has else THEME_FAB.replace('id="theme-toggle"', 'id="theme-toggle-fab"').replace("#theme-toggle.sdf-theme-fab", "#theme-toggle-fab.sdf-theme-fab")
