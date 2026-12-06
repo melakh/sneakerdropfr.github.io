@@ -27,7 +27,11 @@
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"Raffles Sneakers France","description":"Toutes les raffles sneakers en France","url":"https://sneakerdropfr.fr/raffles.html","breadcrumb":{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"SneakerDrop FR","item":"https://sneakerdropfr.fr"},{"@type":"ListItem","position":2,"name":"Raffles","item":"https://sneakerdropfr.fr/raffles.html"}]}}</script>
   <style>
     /* Fond blanc — aligné sur le site */
-    html, body { background: #fff !important; color: #0A0A0A !important; }
+    html:not([data-theme="dark"]), html:not([data-theme="dark"]) body { background: #fff !important; color: #0A0A0A !important; }
+    html[data-theme="dark"], html[data-theme="dark"] body { background: #0F0F0F !important; color: #F0F0F0 !important; }
+    html[data-theme="dark"] .page-hero, html[data-theme="dark"] .section { background: #0F0F0F !important; }
+    html[data-theme="dark"] .page-hero__title { color: #F0F0F0 !important; }
+    html[data-theme="dark"] .raffle-info { background: #1A1A1A !important; color: #F0F0F0 !important; }
     .page-hero { background: #fff; border-bottom: 1px solid var(--border); }
     .section { background: #fff; }
     .page-hero__sub { color: #777; }
