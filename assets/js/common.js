@@ -34,23 +34,31 @@ function trackOutbound(retailer, product) {
   var PREF_KEY = 'theme-pref';
   function applyTheme(dark){
     document.documentElement.setAttribute('data-theme', dark ? 'dark' : 'light');
-    var btn = document.getElementById('theme-toggle');
-    if(btn) btn.textContent = dark ? '☀️' : '🌙';
+    var bs = document.querySelectorAll('#theme-toggle,#theme-toggle-fab,#theme-toggle-footer,#theme-toggle-btn');
+    for(var i = 0; i < bs.length; i++) bs[i].textContent = dark ? '☀️' : '🌙';
   }
   function initTheme(){
     var btn = document.getElementById('theme-toggle');
     var stored = localStorage.getItem(PREF_KEY);
     var prefersDark = stored !== null ? stored === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches;
     applyTheme(prefersDark);
-    if(btn){
-      btn.addEventListener('click', function(){
-        var isDark = document.documentElement.getAttribute('data-theme') === 'dark';
-        var next = !isDark;
-        applyTheme(next);
-        localStorage.setItem(PREF_KEY, next ? 'dark' : 'light');
-      });
-    }
   }
+  // Un seul gestionnaire pour tout le site : intercepté avant les anciens scripts des pages,
+  // sinon deux bascules s'annulent (le mode nuit s'active puis se désactive aussitôt).
+  if(!window.__sdfThemeBound){
+    window.__sdfThemeBound = true;
+    document.addEventListener('click', function(e){
+      var t = e.target && e.target.closest ? e.target.closest('#theme-toggle,#theme-toggle-fab,#theme-toggle-footer,#theme-toggle-btn') : null;
+      if(!t) return;
+      e.stopPropagation();
+      e.preventDefault();
+      var next = document.documentElement.getAttribute('data-theme') !== 'dark';
+      applyTheme(next);
+      try { localStorage.setItem(PREF_KEY, next ? 'dark' : 'light'); } catch(err) {}
+    }, true);
+  }
+  // Anti-flash : appliquer tout de suite
+  try { var _s = localStorage.getItem(PREF_KEY); if(_s === 'dark' || (_s === null && window.matchMedia('(prefers-color-scheme: dark)').matches)) document.documentElement.setAttribute('data-theme','dark'); } catch(e) {}
   if(document.readyState === 'loading'){
     document.addEventListener('DOMContentLoaded', initTheme);
   } else {
