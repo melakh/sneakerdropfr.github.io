@@ -1,0 +1,45 @@
+/* SneakerDropFR : nettoie les flux JSON lus côté navigateur (revendeurs bannis, fiches masquées, paires vides) */
+(function(){
+  var F=window.fetch; if(!F) return;
+  var B=['stockx','goat','limited resell','klekt','restocks','laced','stadium goods','flight club','alias','bump','geturbrick'];
+  var M=null;
+  function mask(){ if(!M) M=F.call(window,'/scripts/fiches_masquees.json?t='+Date.now()).then(function(r){return r.ok?r.json():[];}).catch(function(){return [];}); return M; }
+  function bad(r){ if(!r||typeof r!=='object') return false; var t=(String(r.name||'')+' '+String(r.url||'')).toLowerCase(); for(var i=0;i<B.length;i++){ if(t.indexOf(B[i])>=0) return true; } return false; }
+  function num(v){ var n=parseFloat(String(v==null?'':v).replace(',','.').replace(/[^0-9.]/g,'')); return isNaN(n)?0:n; }
+  function incomplete(e){
+    if(e.retailers&&e.retailers.length) return false;
+    var d=String(e.date||'').trim(), m=d.match(/^(\d{2})\/(\d{2})\/(\d{4})$/);
+    if(m) d=m[3]+'-'+m[2]+'-'+m[1];
+    if(!/^\d{4}-\d{2}-\d{2}$/.test(d)) return true;
+    return d>=new Date().toISOString().slice(0,10) && !num(e.price);
+  }
+  function clean(x,ms){
+    if(Array.isArray(x)){
+      var out=[];
+      for(var i=0;i<x.length;i++){
+        var v=x[i];
+        if(v&&typeof v==='object'&&!Array.isArray(v)&&v.id){
+          if(Array.isArray(v.retailers)&&v.retailers.length){
+            var k=v.retailers.filter(function(r){return !bad(r);});
+            if(k.length!==v.retailers.length){ if(!k.length) continue; v=Object.assign({},v,{retailers:k}); }
+          }
+          if(ms.indexOf(v.id)>=0||incomplete(v)) continue;
+        }
+        out.push(clean(v,ms));
+      }
+      return out;
+    }
+    if(x&&typeof x==='object'){ var y={}; for(var key in x){ y[key]=clean(x[key],ms); } return y; }
+    return x;
+  }
+  window.fetch=function(u){
+    var s=String(u&&u.url?u.url:u);
+    if(!/(releases|releases_past|weekly_data|bstn_upcoming)\.json/.test(s)) return F.apply(this,arguments);
+    return Promise.all([F.apply(this,arguments),mask()]).then(function(a){
+      var r=a[0]; if(!r.ok) return r;
+      return r.clone().json().then(function(j){
+        return new Response(JSON.stringify(clean(j,a[1]||[])),{status:200,headers:{'Content-Type':'application/json'}});
+      }).catch(function(){return r;});
+    });
+  };
+})();
