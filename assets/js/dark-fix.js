@@ -33,7 +33,7 @@
       if (fg.length > 3) { var a = fg[3]; fg = [0,1,2].map(function(j){ return fg[j]*a + b.c[j]*(1-a); }); }
       if (ratio(fg, b.c) >= 3) continue;
       var lb = lum(b.c);
-      if (lb > .55 && lum(fg) > .35 && b.el !== document.body){
+      if (lb > .55 && lum(fg) > .35 && b.el !== document.body && !b.el.hasAttribute('data-sdf-ph')){
         // texte clair sur un encadré blanc : on assombrit l'encadré
         setP(b.el, 'background-color', '#1a1a1a'); setP(b.el, 'border-color', '#2c2c2c');
       } else {
@@ -58,14 +58,38 @@
     }
     return n;
   }
+  // Photos des paires : fond clair même en mode nuit (sinon les paires noires disparaissent)
+  var PHOTO_BG = '#f2f2f0';
+  function photos(){
+    var imgs = document.querySelectorAll('img'), n = 0;
+    for (var i = 0; i < imgs.length; i++){
+      var im = imgs[i], src = im.currentSrc || im.src || '';
+      if (!/\/images\/|sneakernews|whentocop|bstn|solebox|snipes|cdn|product/i.test(src) || /logo|icon|favicon|\.svg/i.test(src)) continue;
+      var ri = im.getBoundingClientRect(); if (ri.width < 50 || ri.height < 40) continue;
+      var el = im.parentElement, best = null;
+      for (var k = 0; k < 3 && el && el !== document.body; k++, el = el.parentElement){
+        var r = el.getBoundingClientRect();
+        if (r.width * r.height > ri.width * ri.height * 2.6 + 4000) break;
+        var c = rgb(getComputedStyle(el).backgroundColor);
+        if (c && (c.length < 4 || c[3] > .5)) { best = el; if (lum(c) > .6) { best = null; break; } }
+      }
+      if (!best) best = im.parentElement;
+      if (best && !best.hasAttribute('data-sdf-ph')) {
+        best.setAttribute('data-sdf-ph', '1'); setP(best, 'background-color', PHOTO_BG);
+        var cs = getComputedStyle(im); if (cs.mixBlendMode === 'normal') setP(im, 'mix-blend-mode', 'multiply');
+        n++;
+      }
+    }
+    return n;
+  }
   var busy = false, timer = null;
   function run(){
     if (busy) return; busy = true;
-    try { if (D.getAttribute('data-theme') === 'dark') { boxes(); for (var k = 0; k < 3 && pass(); k++); } } catch(e) {}
+    try { if (D.getAttribute('data-theme') === 'dark') { boxes(); photos(); for (var k = 0; k < 3 && pass(); k++); } } catch(e) {}
     busy = false;
   }
   function undo(){
-    fixed.forEach(function(el){ (el.getAttribute('data-sdf-dkp') || '').split(',').forEach(function(p){ if (p) el.style.removeProperty(p); }); el.removeAttribute(MARK); el.removeAttribute('data-sdf-dkp'); });
+    fixed.forEach(function(el){ (el.getAttribute('data-sdf-dkp') || '').split(',').forEach(function(p){ if (p) el.style.removeProperty(p); }); el.removeAttribute(MARK); el.removeAttribute('data-sdf-dkp'); el.removeAttribute('data-sdf-ph'); });
     fixed = [];
   }
   function schedule(d){ clearTimeout(timer); timer = setTimeout(run, d || 250); }
@@ -78,6 +102,7 @@
       for (var i = 0; i < ms.length; i++) if (ms[i].type === 'childList' && ms[i].addedNodes.length) { schedule(400); return; }
     }).observe(document.body, {childList: true, subtree: true});
     window.addEventListener('load', function(){ schedule(300); });
+    document.addEventListener('load', function(e){ if (e.target && e.target.tagName === 'IMG' && D.getAttribute('data-theme') === 'dark') schedule(200); }, true);
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();
 })();
