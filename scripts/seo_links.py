@@ -591,9 +591,65 @@ def hide_incomplete():
     print(f"  paires incomplètes masquées : {len(blocked)} ({n} fiche(s) retirée(s))")
 
 
+THEME_FAB = (
+    '<style id="sdf-theme-fab">#theme-toggle.sdf-theme-fab{position:fixed;left:14px;bottom:14px;z-index:9998;'
+    'width:44px;height:44px;border-radius:50%;border:1px solid rgba(0,0,0,.15);background:#fff;color:#0A0A0A;'
+    'font-size:1.15rem;line-height:1;display:flex;align-items:center;justify-content:center;cursor:pointer;'
+    'box-shadow:0 4px 14px rgba(0,0,0,.18)}'
+    'html[data-theme="dark"] #theme-toggle.sdf-theme-fab{background:#1A1A1A;color:#F0F0F0;border-color:#2C2C2C}</style>'
+    '<button id="theme-toggle" class="sdf-theme-fab" type="button" aria-label="Basculer mode sombre/clair" '
+    'title="Mode sombre / clair">🌙</button>'
+)
+
+
+def add_theme_everywhere():
+    """Au déploiement (dossier de travail, sans commit) : mode nuit sur toutes les pages.
+    Ajoute si besoin le script commun du thème, les styles sombres et un bouton flottant."""
+    n_js = n_css = n_btn = 0
+    for dp, dns, fns in os.walk(ROOT):
+        rel = os.path.relpath(dp, ROOT)
+        if rel.split(os.sep)[0] in ("images", ".git", "node_modules", "scripts", ".github"):
+            dns[:] = []
+            continue
+        for f in fns:
+            if not f.endswith(".html"):
+                continue
+            path = os.path.join(dp, f)
+            try:
+                s = open(path, encoding="utf-8").read()
+            except Exception:
+                continue
+            if "<head" not in s or "</body>" not in s:
+                continue
+            o = s
+            head_add = ""
+            if "assets/js/common.js" not in s and "assets/js/theme.js" not in s:
+                head_add += '<script src="/assets/js/theme.js"></script>'
+                n_js += 1
+            top = os.path.relpath(path, ROOT) in ("index.html", "sorties.html")
+            if not top and "assets/css/shared.css" not in s and "assets/css/dark.css" not in s:
+                head_add += '<link rel="stylesheet" href="/assets/css/dark.css" />'
+                n_css += 1
+            if head_add:
+                s = re.sub(r"(<head[^>]*>)", lambda m: m.group(1) + head_add, s, count=1)
+            has = 'id="theme-toggle"' in s
+            if (not has or os.path.relpath(path, ROOT) == "restocks.html") and 'id="theme-toggle-fab"' not in s and 'class="sdf-theme-fab"' not in s:
+                fab = THEME_FAB if not has else THEME_FAB.replace('id="theme-toggle"', 'id="theme-toggle-fab"').replace("#theme-toggle.sdf-theme-fab", "#theme-toggle-fab.sdf-theme-fab")
+                i = s.rfind("</body>")
+                s = s[:i] + fab + s[i:]
+                n_btn += 1
+            if s != o:
+                open(path, "w", encoding="utf-8").write(s)
+    print(f"  mode nuit : script ajouté {n_js}, styles sombres {n_css}, bouton {n_btn}")
+
+
 def main():
     hide_incomplete()
     fix_affiliate_links()
+    try:
+        add_theme_everywhere()
+    except Exception as e:
+        print("  mode nuit : erreur", e)
     up, past = collect()
     print(f"SEO links : {len(up)} à venir, {len(past)} passées (fiches existantes)")
     if not up and not past:
