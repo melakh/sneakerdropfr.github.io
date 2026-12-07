@@ -515,6 +515,131 @@
     ]
   },
   {
+    "id": "nike-air-force-1-low-protro-lenticular-snakeskin-iv4920-001",
+    "slug": "nike-air-force-1-low-protro-lenticular-snakeskin-iv4920-001",
+    "featured": false,
+    "year": 2026,
+    "sku": "IV4920-001",
+    "title": "Nike Air Force 1 Low Protro Lenticular Snakeskin",
+    "brand": "Nike",
+    "date": "2026-12-15",
+    "date_display": "15 décembre 2026",
+    "price": 150,
+    "image_url": "/images/IV4920-001.webp",
+    "wtc_url": "https://www.whentocop.fr/drops/nike-air-force-1-low-protro-lenticular-snakeskin-iv4920-001",
+    "retailers": [
+      {
+        "name": "Nike SNKRS",
+        "url": "https://www.awin1.com/cread.php?awinmid=16328&awinaffid=737541&clickref=IV4920-001&ued=https%3A%2F%2Fwww.nike.com%2Ffr%2Flaunch%2Ft%2Fair-force-1-low-protro-black-and-venom-green-snkrs",
+        "price": "150€"
+      },
+      {
+        "name": "Geturbrick",
+        "url": "https://geturbrick.com/products/nike-air-force-1-low-protro-kobe-bryant-lenticular-snakeskin?variant=56128789709137&utm_source=whentocop&utm_medium=geturbrick-IV4920-001-wtc-tech",
+        "price": "335€"
+      }
+    ]
+  },
+  {
+    "id": "new-balance-991v1-made-in-uk-black-silver-m991lk1",
+    "slug": "new-balance-991v1-made-in-uk-black-silver-m991lk1",
+    "featured": false,
+    "year": 2026,
+    "sku": "M991LK1",
+    "title": "New Balance 991v1 Made In UK Black Silver",
+    "brand": "New Balance",
+    "date": "2026-12-17",
+    "date_display": "17 décembre 2026",
+    "price": 270,
+    "image_url": "/images/M991LK1.webp",
+    "wtc_url": "https://www.whentocop.fr/drops/new-balance-991v1-made-in-uk-black-silver-m991lk1",
+    "retailers": [
+      {
+        "name": "New Balance",
+        "url": "https://newbalanceemea.pxf.io/c/2379306/2378056/29803?subId1=M991LK1&u=https%3A%2F%2Fwww.newbalance.fr%2Ffr%2Fpd%2Fmade-in-uk-991v1-luxe-leather%2FM991V1_LI-FTW-834103.html",
+        "price": "270€"
+      },
+      {
+        "name": "Asphaltgold",
+        "url": "https://assets.ikhnaie.link/click.html?wgcampaignid=1455575&wgprogramid=300900&clickref=M991LK1&wgtarget=https://www.asphaltgold.com/fr/products/new-balance-991-v1-made-in-england-luxe-suede-black-silver-golden-green",
+        "price": "270€"
+      }
+    ]
+  },
+  {
+    "id": "tekken-nike-air-max-1-low-poly-french-blue-iw1290-001",
+    "slug": "tekken-nike-air-max-1-low-poly-french-blue-iw1290-001",
+    "featured": false,
+    "year": 2026,
+    "sku": "IW1290-001",
+    "title": "Tekken x Nike Air Max 1 Low Poly French Blue",
+    "brand": "Nike",
+    "date": "2026-12-18",
+    "date_display": "18 décembre 2026",
+    "price": 160,
+    "image_url": "/images/IW1290-001.webp",
+    "wtc_url": "https://www.whentocop.fr/drops/tekken-nike-air-max-1-low-poly-french-blue-iw1290-001",
+    "retailers": [
+      {
+        "name": "Nike SNKRS",
+        "url": "https://www.awin1.com/cread.php?awinmid=16328&awinaffid=737541&clickref=IW1290001&ued=https%3A%2F%2Fwww.nike.com%2Ffr%2Flaunch%2Ft%2Fnike-tekken-air-max-1-low-poly-king",
+        "price": "160€"
+      },
+      {
+        "name": "Geturbrick",
+        "url": "https://geturbrick.com/products/nike-air-max-1-tekken-8-low-poly-combo-french-blue?variant=56128783745361&utm_source=whentocop&utm_medium=geturbrick-IW1290-001-wtc-tech",
+        "price": "1070€"
+      }
+    ]
+  },
+  {
+    "id": "nike-atwo-wmns-christmas-jf2355-600",
+    "slug": "nike-atwo-wmns-christmas-jf2355-600",
+    "featured": false,
+    "year": 2026,
+    "sku": "JF2355-600",
+    "title": "Nike A'Two WMNS Christmas",
+    "brand": "Nike",
+    "date": "2026-12-18",
+    "date_display": "18 décembre 2026",
+    "price": 140,
+    "image_url": "/images/JF2355-600.webp",
+    "wtc_url": "https://www.whentocop.fr/drops/nike-atwo-wmns-christmas-jf2355-600",
+    "retailers": [
+      {
+        "name": "Geturbrick",
+        "url": "https://geturbrick.com/products/nike-aja-wilson-atwo-christmas-womens?variant=56030624350545&utm_source=whentocop&utm_medium=geturbrick-JF2355-600-wtc-tech",
+        "price": "250€"
+      },
+      {
+        "name": "Nike",
+        "url": "https://www.awin1.com/pclick.php?p=47046023603&a=737541&m=16328&clickref=JF2355-600",
+        "price": "140€"
+      }
+    ]
+  },
+  {
+    "id": "social-status-air-jordan-1-low-og-sashiko-iu4982-600",
+    "slug": "social-status-air-jordan-1-low-og-sashiko-iu4982-600",
+    "featured": false,
+    "year": 2026,
+    "sku": "IU4982-600",
+    "title": "Social Status x Air Jordan 1 Low OG Sashiko",
+    "brand": "Air Jordan",
+    "date": "2026-12-18",
+    "date_display": "18 décembre 2026",
+    "price": 160,
+    "image_url": "/images/IU4982-600.webp",
+    "wtc_url": "https://www.whentocop.fr/drops/social-status-air-jordan-1-low-og-sashiko-iu4982-600",
+    "retailers": [
+      {
+        "name": "Footshop",
+        "url": "https://www.dpbolvw.net/click-100169928-13502434?sid=IU4982-600&url=https://releases.footshop.com/air-jordan-1-low-og-x-social-status-Jw2cLKIBhkDru117umli",
+        "price": "160€"
+      }
+    ]
+  },
+  {
     "id": "air-jordan-1-mid-se-team-red-io7449-600",
     "slug": "air-jordan-1-mid-se-team-red-io7449-600",
     "featured": false,
