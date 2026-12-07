@@ -23,7 +23,8 @@
         "url": "https://assets.ikhnaie.link/click.html?wgcampaignid=1455575&wgprogramid=11969&clickref=LA2200&wgtarget=https://footdistrict.com/fr/products/adidas-originals-x-huni-megaride-s2-la2200",
         "price": "180€"
       }
-    ]
+    ],
+    "colorway": "Black/Pink"
   },
   {
     "id": "new-balance-gator-run-field-green-sea-moss-ugtr5tl",
@@ -224,7 +225,8 @@
         "url": "https://geturbrick.com/products/nike-ovolo-2-0-black-womens?variant=56128879853905&utm_source=whentocop&utm_medium=geturbrick-IQ7315-001-wtc-tech",
         "price": "325€"
       }
-    ]
+    ],
+    "colorway": "Black"
   },
   {
     "id": "soulgoods-salomon-xa-pro-3d-walnut-dark-earth-lichen-l45471300",
@@ -368,7 +370,8 @@
         "url": "https://geturbrick.com/products/nike-air-zoom-alphafly-next-4-gyakusou-sail-university-red?variant=56030966677841&utm_source=whentocop&utm_medium=geturbrick-IZ1246-100-wtc-tech",
         "price": "775€"
       }
-    ]
+    ],
+    "colorway": "Sail/University Red"
   },
   {
     "id": "nike-vomero-plus-sp-gyakusou-black-cargo-khaki-ir0121-001",
@@ -409,7 +412,8 @@
         "url": "https://geturbrick.com/products/nike-vomero-plus-gyakusou-black-cargo-khaki?variant=56030631231825&utm_source=whentocop&utm_medium=geturbrick-IR0121-001-wtc-tech",
         "price": "455€"
       }
-    ]
+    ],
+    "colorway": "Black/Khaki"
   },
   {
     "id": "air-jordan-11-retro-og-space-jam-ct8012-900",
@@ -538,7 +542,8 @@
         "url": "https://geturbrick.com/products/nike-air-force-1-low-protro-kobe-bryant-lenticular-snakeskin?variant=56128789709137&utm_source=whentocop&utm_medium=geturbrick-IV4920-001-wtc-tech",
         "price": "335€"
       }
-    ]
+    ],
+    "silhouette": "Air Force 1"
   },
   {
     "id": "new-balance-991v1-made-in-uk-black-silver-m991lk1",
@@ -564,7 +569,8 @@
         "url": "https://assets.ikhnaie.link/click.html?wgcampaignid=1455575&wgprogramid=300900&clickref=M991LK1&wgtarget=https://www.asphaltgold.com/fr/products/new-balance-991-v1-made-in-england-luxe-suede-black-silver-golden-green",
         "price": "270€"
       }
-    ]
+    ],
+    "colorway": "Black/Silver"
   },
   {
     "id": "tekken-nike-air-max-1-low-poly-french-blue-iw1290-001",
@@ -590,7 +596,9 @@
         "url": "https://geturbrick.com/products/nike-air-max-1-tekken-8-low-poly-combo-french-blue?variant=56128783745361&utm_source=whentocop&utm_medium=geturbrick-IW1290-001-wtc-tech",
         "price": "1070€"
       }
-    ]
+    ],
+    "silhouette": "Air Max 1",
+    "colorway": "Blue"
   },
   {
     "id": "nike-atwo-wmns-christmas-jf2355-600",
@@ -637,7 +645,8 @@
         "url": "https://www.dpbolvw.net/click-100169928-13502434?sid=IU4982-600&url=https://releases.footshop.com/air-jordan-1-low-og-x-social-status-Jw2cLKIBhkDru117umli",
         "price": "160€"
       }
-    ]
+    ],
+    "silhouette": "Air Jordan 1"
   },
   {
     "id": "air-jordan-1-mid-se-team-red-io7449-600",
