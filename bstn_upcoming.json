@@ -1,45 +1,5 @@
 [
   {
-    "nom": "Saucony x Westside Gunn GRID JAZZ 9",
-    "marque": "Saucony",
-    "prix": "239,99 €",
-    "image_url": "https://img.bstn.com/card-default/saucony/saucony-x-westside-gunn-grid-jazz-9-s71047-1-0368657/S71047-1/S71047-1-03.jpg",
-    "lien_produit": "",
-    "lien_affilie": "",
-    "date": "2026-12-03",
-    "couleur": ""
-  },
-  {
-    "nom": "Adidas ZX 8000 'MADE IN GERMANY'",
-    "marque": "Adidas",
-    "prix": "199,99 €",
-    "image_url": "https://img.bstn.com/card-default/adidas/adidas-zx-8000-made-in-germany-kz8466-0366851/KZ8466/KZ8466-03.jpg",
-    "lien_produit": "https://www.bstn.com/eu_fr/p/adidas-zx-8000-made-in-germany-kz8466-0366851",
-    "lien_affilie": "https://www.awin1.com/cread.php?awinmid=104979&awinaffid=2855487&p=https%3A%2F%2Fwww.bstn.com%2Feu_fr%2Fp%2Fadidas-zx-8000-made-in-germany-kz8466-0366851",
-    "date": "2026-12-04",
-    "couleur": ""
-  },
-  {
-    "nom": "Air Jordan 10 Retro 'Black And Dark Concord'",
-    "marque": "Jordan",
-    "prix": "209,99 €",
-    "image_url": "https://img.bstn.com/card-default/jordan/jordan-air-jordan-10-retro-black-and-dark-concord-hj6779-002-0360914/HJ6779-002/HJ6779-002-03.jpg",
-    "lien_produit": "https://www.bstn.com/eu_fr/p/jordan-air-jordan-10-retro-black-and-dark-concord-hj6779-002-0360914",
-    "lien_affilie": "https://www.awin1.com/cread.php?awinmid=104979&awinaffid=2855487&p=https%3A%2F%2Fwww.bstn.com%2Feu_fr%2Fp%2Fjordan-air-jordan-10-retro-black-and-dark-concord-hj6779-002-0360914",
-    "date": "2026-12-05",
-    "couleur": ""
-  },
-  {
-    "nom": "x Solefly AIR JORDAN 5 RETRO OG",
-    "marque": "Jordan",
-    "prix": "224,99 €",
-    "image_url": "https://img.bstn.com/card-default/jordan/jordan-air-jordan-5-retro-og-sp-iu0734-001-0367998/IU0734-001/IU0734-001-03.jpg",
-    "lien_produit": "https://www.bstn.com/eu_fr/p/jordan-air-jordan-5-retro-og-sp-iu0734-001-0367998",
-    "lien_affilie": "https://www.awin1.com/cread.php?awinmid=104979&awinaffid=2855487&p=https%3A%2F%2Fwww.bstn.com%2Feu_fr%2Fp%2Fjordan-air-jordan-5-retro-og-sp-iu0734-001-0367998",
-    "date": "2026-12-05",
-    "couleur": ""
-  },
-  {
     "nom": "Vans LX OLD SKOOL 36 PEARLIZED",
     "marque": "Vans",
     "prix": "129,99 €",
@@ -47,6 +7,16 @@
     "lien_produit": "https://www.bstn.com/eu_fr/p/vans-lx-old-skool-36-pearlized-vn000e8vizq1-0362265",
     "lien_affilie": "https://www.awin1.com/cread.php?awinmid=104979&awinaffid=2855487&p=https%3A%2F%2Fwww.bstn.com%2Feu_fr%2Fp%2Fvans-lx-old-skool-36-pearlized-vn000e8vizq1-0362265",
     "date": "2026-12-10",
+    "couleur": ""
+  },
+  {
+    "nom": "Hoka One One TOR ULTRA LO 66 NORTH",
+    "marque": "Hoka One One",
+    "prix": "239,99 €",
+    "image_url": "https://img.bstn.com/card-default/hoka-one-one/hoka-one-one-tor-ultra-lo-66-north-1185593-gcb-0360556/1185593-GCB/1185593-GCB-03.jpg",
+    "lien_produit": "https://www.bstn.com/eu_fr/p/hoka-one-one-tor-ultra-lo-66-north-1185593-gcb-0360556",
+    "lien_affilie": "https://www.awin1.com/cread.php?awinmid=104979&awinaffid=2855487&p=https%3A%2F%2Fwww.bstn.com%2Feu_fr%2Fp%2Fhoka-one-one-tor-ultra-lo-66-north-1185593-gcb-0360556",
+    "date": "2026-12-11",
     "couleur": ""
   },
   {
@@ -67,6 +37,36 @@
     "lien_produit": "https://www.bstn.com/eu_fr/p/new-balance-kawhi-v-ukls3qz-0359993",
     "lien_affilie": "https://www.awin1.com/cread.php?awinmid=104979&awinaffid=2855487&p=https%3A%2F%2Fwww.bstn.com%2Feu_fr%2Fp%2Fnew-balance-kawhi-v-ukls3qz-0359993",
     "date": "2026-12-11",
+    "couleur": ""
+  },
+  {
+    "nom": "JORDAN 11 RETRO (TD) 'Space Jam'",
+    "marque": "Jordan",
+    "prix": "79,99 €",
+    "image_url": "https://img.bstn.com/card-default/jordan/jordan-jordan-11-retro-td-space-jam-378040-900-0360912/378040-900/378040-900-03.jpg",
+    "lien_produit": "https://www.bstn.com/eu_fr/p/jordan-jordan-11-retro-td-space-jam-378040-900-0360912",
+    "lien_affilie": "https://www.awin1.com/cread.php?awinmid=104979&awinaffid=2855487&p=https%3A%2F%2Fwww.bstn.com%2Feu_fr%2Fp%2Fjordan-jordan-11-retro-td-space-jam-378040-900-0360912",
+    "date": "2026-12-12",
+    "couleur": ""
+  },
+  {
+    "nom": "AIR JORDAN 11 RETRO 'Space Jam'",
+    "marque": "Jordan",
+    "prix": "209,99 €",
+    "image_url": "https://img.bstn.com/card-default/jordan/jordan-air-jordan-11-retro-space-jam-ct8012-900-0360913/CT8012-900/CT8012-900-03.jpg",
+    "lien_produit": "https://www.bstn.com/eu_fr/p/jordan-air-jordan-11-retro-space-jam-ct8012-900-0360913",
+    "lien_affilie": "https://www.awin1.com/cread.php?awinmid=104979&awinaffid=2855487&p=https%3A%2F%2Fwww.bstn.com%2Feu_fr%2Fp%2Fjordan-air-jordan-11-retro-space-jam-ct8012-900-0360913",
+    "date": "2026-12-12",
+    "couleur": ""
+  },
+  {
+    "nom": "Saucony x Westside Gunn GRID JAZZ 9",
+    "marque": "Saucony",
+    "prix": "239,99 €",
+    "image_url": "https://img.bstn.com/card-default/saucony/saucony-x-westside-gunn-grid-jazz-9-s71047-1-0368657/S71047-1/S71047-1-03.jpg",
+    "lien_produit": "",
+    "lien_affilie": "",
+    "date": "",
     "couleur": ""
   }
 ]
