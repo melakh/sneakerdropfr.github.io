@@ -135,6 +135,11 @@
         "name": "Slam Jam",
         "url": "https://www.dpbolvw.net/click-100169928-15439353?sid=U189043B&url=https://slamjam.com/en-fr/products/new-balance-footwear-u189043b-black-j359266",
         "price": "190€"
+      },
+      {
+        "name": "SNS",
+        "url": "https://www.dpbolvw.net/click-100169928-17152884?sid=U189043B&url=https://sneakersnstuff.com/en-eu/products/new-balance-abzorb-1890a-u189043b",
+        "price": "190€"
       }
     ],
     "colorway": "Black"
@@ -187,6 +192,16 @@
         "name": "Geturbrick",
         "url": "https://geturbrick.com/products/vans-lx-old-skool-36-pearlized-pack-red?variant=54837167817041&utm_source=whentocop&utm_medium=geturbrick-VN000E8VIZQ-wtc-tech",
         "price": "360€"
+      },
+      {
+        "name": "Slam Jam",
+        "url": "https://www.dpbolvw.net/click-100169928-15439353?sid=VN000E8VIZQ1&url=https://slamjam.com/en-fr/products/vans-footwear-lx-old-skool-36-red-j362009",
+        "price": "130€"
+      },
+      {
+        "name": "Solebox",
+        "url": "https://www.awin1.com/cread.php?awinmid=20964&awinaffid=2855487&ued=https%3A%2F%2Fwww.solebox.com%2Ffr-fr%2Fp%2Fvans-lx-old-skool-36-pearlized-rouge-104568",
+        "price": "130€"
       }
     ],
     "colorway": "Red"
@@ -416,6 +431,93 @@
     "colorway": "Black/Khaki"
   },
   {
+    "id": "new-balance-990v7-made-in-usa-black-cement-u990bk7",
+    "slug": "new-balance-990v7-made-in-usa-black-cement-u990bk7",
+    "featured": false,
+    "year": 2026,
+    "sku": "U990BK7",
+    "title": "New Balance 990v7 Made In USA Black Cement",
+    "brand": "New Balance",
+    "date": "2026-12-11",
+    "date_display": "11 décembre 2026",
+    "price": 210,
+    "image_url": "/images/U990BK7.webp",
+    "wtc_url": "https://www.whentocop.fr/drops/new-balance-990v7-made-in-usa-black-cement-u990bk7",
+    "retailers": [
+      {
+        "name": "New Balance",
+        "url": "https://newbalanceemea.pxf.io/c/2379306/2378056/29803?subId1=U990BK7&u=https%3A%2F%2Fwww.newbalance.fr%2Ffr%2Fpd%2Fmade-in-usa-990v7%2FU990V7-53070-PMG-EMEA.html",
+        "price": "210€"
+      },
+      {
+        "name": "FootDistrict",
+        "url": "https://assets.ikhnaie.link/click.html?wgcampaignid=1455575&wgprogramid=11969&clickref=U990BK7&wgtarget=https://footdistrict.com/fr/products/new-balance-u990v7-bk7-made-in-usa-u990bk7",
+        "price": "210€"
+      },
+      {
+        "name": "Offspring",
+        "url": "https://click.linksynergy.com/deeplink?id=Nt67yr1xdJU&mid=50689&murl=https://www.offspring.co.uk/view/product/offspring_catalog/5,22/5712058677&u1=U990BK7",
+        "price": "210€"
+      },
+      {
+        "name": "Geturbrick",
+        "url": "https://geturbrick.com/products/new-balance-990v7-miusa-black-cement?variant=56030671569233&utm_source=whentocop&utm_medium=geturbrick-U990BK7-wtc-tech",
+        "price": "965€"
+      }
+    ]
+  },
+  {
+    "id": "pharrell-williams-adidas-adistar-jellyfish-auburn-timber-kk2889",
+    "slug": "pharrell-williams-adidas-adistar-jellyfish-auburn-timber-kk2889",
+    "featured": false,
+    "year": 2026,
+    "sku": "KK2889",
+    "title": "Pharrell Williams x adidas Adistar Jellyfish Auburn Timber",
+    "brand": "Adidas",
+    "date": "2026-12-11",
+    "date_display": "11 décembre 2026",
+    "price": 300,
+    "image_url": "/images/KK2889.webp",
+    "wtc_url": "https://www.whentocop.fr/drops/pharrell-williams-adidas-adistar-jellyfish-auburn-timber-kk2889",
+    "retailers": [
+      {
+        "name": "Adidas Confirmed",
+        "url": "https://www.awin1.com/cread.php?awinmid=77010&awinaffid=737541&ued=https%3A%2F%2Fwww.adidas.fr%2Fchaussure-pw-adistar-jellyfish%2FKK2889.html",
+        "price": "300€"
+      },
+      {
+        "name": "Footshop",
+        "url": "https://www.dpbolvw.net/click-100169928-13502434?sid=KK2889&url=https://releases.footshop.com/adidas-x-pharrell-williams-adistar-jellyfish-KuYvE6IBhkDru117l8OO",
+        "price": "300€"
+      },
+      {
+        "name": "FootDistrict",
+        "url": "https://assets.ikhnaie.link/click.html?wgcampaignid=1455575&wgprogramid=11969&clickref=KK2889&wgtarget=https://footdistrict.com/fr/products/adidas-originals-x-pharrell-williams-virginia-adistar-jellyfish-auburn-timber-kk2889",
+        "price": "300€"
+      },
+      {
+        "name": "Solebox",
+        "url": "https://www.awin1.com/cread.php?awinmid=20964&awinaffid=2855487&ued=https%3A%2F%2Fwww.solebox.com%2Ffr-fr%2Fp%2Fadidas-originals-x-pharrell-adistar-jellyfish-brun-97423",
+        "price": "300€"
+      },
+      {
+        "name": "Urbanstar",
+        "url": "https://www.dpbolvw.net/click-100169928-15786901?sid=KK2889AUBURNTIMBERYELLOW&url=https://www.urbanstaroma.com/fr/products/unisex-adidas-originals-virginia-adistar-jellyfish-x-pharrell-williams-auburn-timber-yellow-kk2889-8556795",
+        "price": "300€"
+      },
+      {
+        "name": "BSTN",
+        "url": "https://www.awin1.com/pclick.php?p=47004857753&a=737541&m=104979&clickref=KK2889",
+        "price": "300€"
+      },
+      {
+        "name": "Geturbrick",
+        "url": "https://geturbrick.com/products/adidas-adistar-jellyfish-pharrell-williams-auburn-timber?variant=54452323680593&utm_source=whentocop&utm_medium=geturbrick-KK2889-wtc-tech",
+        "price": "470€"
+      }
+    ]
+  },
+  {
     "id": "air-jordan-11-retro-og-space-jam-ct8012-900",
     "slug": "air-jordan-11-retro-og-space-jam-ct8012-900",
     "featured": false,
@@ -493,6 +595,11 @@
         "name": "Geturbrick",
         "url": "https://geturbrick.com/products/jordan-11-retro-space-jam-2026?variant=56030787010897&utm_source=whentocop&utm_medium=geturbrick-CT8012-900-wtc-tech",
         "price": "335€"
+      },
+      {
+        "name": "Afew",
+        "url": "https://assets.ikhnaie.link/click.html?wgcampaignid=1455575&wgprogramid=10319&clickref=CT8012-900&wgtarget=https://en.afew-store.com/products/air-jordan-11-retro-multi-color-varsity-royal-white-black",
+        "price": "210€"
       }
     ],
     "silhouette": "Air Jordan 11"
@@ -515,6 +622,92 @@
         "name": "Afew",
         "url": "https://assets.ikhnaie.link/click.html?wgcampaignid=1455575&wgprogramid=10319&clickref=LB8098&wgtarget=https://en.afew-store.com/products/adidas-originals-adistar-mld-by-afew-bliblu-cblack-prered",
         "price": "130€"
+      }
+    ]
+  },
+  {
+    "id": "air-jordan-10-retro-sacramento-hj6779-002",
+    "slug": "air-jordan-10-retro-sacramento-hj6779-002",
+    "featured": false,
+    "year": 2026,
+    "sku": "HJ6779-002",
+    "title": "Air Jordan 10 Retro Sacramento",
+    "brand": "Air Jordan",
+    "date": "2026-12-12",
+    "date_display": "12 décembre 2026",
+    "price": 210,
+    "image_url": "/images/HJ6779-002.webp",
+    "wtc_url": "https://www.whentocop.fr/drops/air-jordan-10-retro-sacramento-hj6779-002",
+    "retailers": [
+      {
+        "name": "Nike SNKRS",
+        "url": "https://www.awin1.com/cread.php?awinmid=16328&awinaffid=737541&clickref=HJ6779-002&ued=https%3A%2F%2Fwww.nike.com%2Ffr%2Flaunch%2Ft%2Fair-jordan-10-black-and-dark-concord-snkrs",
+        "price": "210€"
+      },
+      {
+        "name": "Footshop",
+        "url": "https://www.dpbolvw.net/click-100169928-13502434?sid=HJ6779-002&url=https://releases.footshop.com/air-jordan-10-retro-sacramento-1BVICKIBQJ2hAzD9jHcr",
+        "price": "210€"
+      },
+      {
+        "name": "FootDistrict",
+        "url": "https://assets.ikhnaie.link/click.html?wgcampaignid=1455575&wgprogramid=11969&clickref=HJ6779-002&wgtarget=https://footdistrict.com/fr/products/air-jordan-10-retro-sacramento-hj6779-002",
+        "price": "210€"
+      },
+      {
+        "name": "BSTN",
+        "url": "https://www.awin1.com/cread.php?awinmid=104979&awinaffid=2855487&clickref=HJ6779-002&ued=https%3A%2F%2Fwww.bstn.com%2Feu_fr%2Fp%2Fjordan-air-jordan-10-retro-black-and-dark-concord-hj6779-002-0360914",
+        "price": "210€"
+      },
+      {
+        "name": "END",
+        "url": "https://www.endclothing.com/en-eu/products/air-jordan-10-retro-sneaker-hj6779-002",
+        "price": "210€"
+      },
+      {
+        "name": "SNS",
+        "url": "https://www.dpbolvw.net/click-100169928-17152884?sid=JORDAN-Air-Jordan-10-Retro-“Sacramento”&url=https://sneakersnstuff.com/en-eu/products/jordan-air-jordan-10-retro-hj6779-002",
+        "price": "210€"
+      },
+      {
+        "name": "Afew",
+        "url": "https://assets.ikhnaie.link/click.html?wgcampaignid=1455575&wgprogramid=10319&clickref=HJ6779-002&wgtarget=https://en.afew-store.com/products/air-jordan-10-retro-black-metallic-silver-dark-concord",
+        "price": "210€"
+      },
+      {
+        "name": "Slam Jam",
+        "url": "https://www.dpbolvw.net/click-100169928-15439353?sid=HJ6779-002&url=https://slamjam.com/en-fr/products/nike-jordan-footwear-air-jordan-10-retro-light-steel-grey-black-j378747",
+        "price": "210€"
+      },
+      {
+        "name": "Offspring",
+        "url": "https://click.linksynergy.com/deeplink?id=Nt67yr1xdJU&mid=50689&murl=https://www.offspring.co.uk/view/product/offspring_catalog/5,22/5397659050&u1=HJ6779-002",
+        "price": "210€"
+      },
+      {
+        "name": "Solebox",
+        "url": "https://www.awin1.com/cread.php?awinmid=20964&awinaffid=2855487&ued=https%3A%2F%2Fwww.solebox.com%2Ffr-fr%2Fp%2Fjordan-air-jordan-10-retro-sacramento-noir-105666",
+        "price": "210€"
+      },
+      {
+        "name": "Footpatrol",
+        "url": "https://www.awin1.com/pclick.php?p=47055581958&a=737541&m=5824&clickref=HJ6779-002",
+        "price": "228€"
+      },
+      {
+        "name": "Size?",
+        "url": "https://www.awin1.com/pclick.php?p=47046503115&a=737541&m=7723&clickref=HJ6779-002",
+        "price": "210€"
+      },
+      {
+        "name": "Geturbrick",
+        "url": "https://geturbrick.com/products/jordan-10-retro-sacramento-2026?variant=55894321693009&utm_source=whentocop&utm_medium=geturbrick-HJ6779-002-wtc-tech",
+        "price": "220€"
+      },
+      {
+        "name": "Sevenstore",
+        "url": "https://sevenstore.prf.hn/click/camref:1011l3Ndsh/creativeref:1100l136997/destination:https%3A%2F%2Fwww.sevenstore.com%2Ffootwear-categories%2Fsneakers%2Fjordan-blackmetallic-silverdark-concord-air-jordan-10-retro-sacramento-sneaker%2F%3Fsku%3D41350502000%26locale%3Dgb",
+        "price": "228€"
       }
     ]
   },
