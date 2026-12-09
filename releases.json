@@ -140,6 +140,11 @@
         "name": "SNS",
         "url": "https://www.dpbolvw.net/click-100169928-17152884?sid=U189043B&url=https://sneakersnstuff.com/en-eu/products/new-balance-abzorb-1890a-u189043b",
         "price": "190€"
+      },
+      {
+        "name": "Solebox",
+        "url": "https://www.awin1.com/cread.php?awinmid=20964&awinaffid=2855487&ued=https%3A%2F%2Fwww.solebox.com%2Ffr-fr%2Fp%2Fnew-balance-1890a-u189043b-noir-100884",
+        "price": "190€"
       }
     ],
     "colorway": "Black"
@@ -239,9 +244,50 @@
         "name": "Geturbrick",
         "url": "https://geturbrick.com/products/nike-ovolo-2-0-black-womens?variant=56128879853905&utm_source=whentocop&utm_medium=geturbrick-IQ7315-001-wtc-tech",
         "price": "325€"
+      },
+      {
+        "name": "BSTN",
+        "url": "https://www.awin1.com/cread.php?awinmid=104979&awinaffid=2855487&clickref=IQ7315-001&ued=https%3A%2F%2Fwww.bstn.com%2Feu_fr%2Fp%2Fnike-ovlo-a5-iq7315-001-0368083",
+        "price": "180€"
+      },
+      {
+        "name": "Footshop",
+        "url": "https://www.dpbolvw.net/click-100169928-13502434?url=https%3A%2F%2Fwww.footshop.eu%2Fen%2Fwomen-s-sneakers%2F578623-nike-ovolo-20-black-stealth.html%3Fsize%3D27",
+        "price": "180€"
       }
     ],
     "colorway": "Black"
+  },
+  {
+    "id": "nike-g-t-future-black-mtlc-dark-grey-ir0150-001",
+    "slug": "nike-g-t-future-black-mtlc-dark-grey-ir0150-001",
+    "featured": false,
+    "year": 2026,
+    "sku": "IR0150-001",
+    "title": "Nike G.T. Future Black Dark Grey",
+    "brand": "Nike",
+    "date": "2026-12-10",
+    "date_display": "10 décembre 2026",
+    "price": 180,
+    "image_url": "/images/IR0150-001.webp",
+    "wtc_url": "https://www.whentocop.fr/drops/nike-g-t-future-black-mtlc-dark-grey-ir0150-001",
+    "retailers": [
+      {
+        "name": "Afew",
+        "url": "https://assets.ikhnaie.link/click.html?wgcampaignid=1455575&wgprogramid=10319&clickref=IR0150-001&wgtarget=https://en.afew-store.com/products/nike-g-t-future-black-mtlc-dark-grey",
+        "price": "180€"
+      },
+      {
+        "name": "Geturbrick",
+        "url": "https://geturbrick.com/products/nike-gt-future-black-galaxy?variant=56065505132881&utm_source=whentocop&utm_medium=geturbrick-IR0150-001-wtc-tech",
+        "price": "290€"
+      },
+      {
+        "name": "Foot Locker",
+        "url": "https://www.awin1.com/pclick.php?p=47020599326&a=737541&m=18270&clickref=IR0150-001",
+        "price": "180€"
+      }
+    ]
   },
   {
     "id": "soulgoods-salomon-xa-pro-3d-walnut-dark-earth-lichen-l45471300",
@@ -463,6 +509,11 @@
         "name": "Geturbrick",
         "url": "https://geturbrick.com/products/new-balance-990v7-miusa-black-cement?variant=56030671569233&utm_source=whentocop&utm_medium=geturbrick-U990BK7-wtc-tech",
         "price": "965€"
+      },
+      {
+        "name": "Asphaltgold",
+        "url": "https://assets.ikhnaie.link/click.html?wgcampaignid=1455575&wgprogramid=300900&clickref=U990BK7&wgtarget=https://www.asphaltgold.com/fr/products/new-balance-990-v7-made-in-usa-black-cement",
+        "price": "210€"
       }
     ],
     "colorway": "Black"
@@ -515,6 +566,57 @@
         "name": "Geturbrick",
         "url": "https://geturbrick.com/products/adidas-adistar-jellyfish-pharrell-williams-auburn-timber?variant=54452323680593&utm_source=whentocop&utm_medium=geturbrick-KK2889-wtc-tech",
         "price": "470€"
+      }
+    ]
+  },
+  {
+    "id": "pharrell-adidas-adistar-jellyfish-dark-brown-frozen-green-kk2888",
+    "slug": "pharrell-adidas-adistar-jellyfish-dark-brown-frozen-green-kk2888",
+    "featured": false,
+    "year": 2026,
+    "sku": "KK2888",
+    "title": "Pharrell x adidas Adistar Jellyfish Dark Brown Frozen Green",
+    "brand": "Adidas",
+    "date": "2026-12-11",
+    "date_display": "11 décembre 2026",
+    "price": 300,
+    "image_url": "/images/KK2888.webp",
+    "wtc_url": "https://www.whentocop.fr/drops/pharrell-adidas-adistar-jellyfish-dark-brown-frozen-green-kk2888",
+    "retailers": [
+      {
+        "name": "Adidas Confirmed",
+        "url": "https://www.awin1.com/cread.php?awinmid=77010&awinaffid=737541&clickref=KK2888&ued=https%3A%2F%2Fwww.adidas.fr%2Fchaussure-pw-adistar-jellyfish%2FKK2888.html",
+        "price": "300€"
+      },
+      {
+        "name": "Footshop",
+        "url": "https://www.dpbolvw.net/click-100169928-13502434?sid=KK2888&url=https://releases.footshop.com/adidas-x-pharrell-williams-adistar-jellyfish-z94rE6IB855nFHXGD31Q",
+        "price": "300€"
+      },
+      {
+        "name": "FootDistrict",
+        "url": "https://assets.ikhnaie.link/click.html?wgcampaignid=1455575&wgprogramid=11969&clickref=KK2888&wgtarget=https://footdistrict.com/fr/products/adidas-originals-x-pharrell-williams-virginia-adistar-jellyfish-brown-frog-kk2888",
+        "price": "300€"
+      },
+      {
+        "name": "Offspring",
+        "url": "https://click.linksynergy.com/deeplink?id=Nt67yr1xdJU&mid=50689&murl=https://www.offspring.co.uk/view/product/offspring_catalog/2,20/5513568429&u1=KK2888",
+        "price": "300€"
+      },
+      {
+        "name": "Asphaltgold",
+        "url": "https://assets.ikhnaie.link/click.html?wgcampaignid=1455575&wgprogramid=300900&clickref=KK2888&wgtarget=https://www.asphaltgold.com/fr/products/adidas-x-pharrell-williams-adistar-jellyfish-dark-brown-frozen-green-core-black",
+        "price": "300€"
+      },
+      {
+        "name": "SNS",
+        "url": "https://www.dpbolvw.net/click-100169928-17152884?url=https%3A%2F%2Fwww.sneakersnstuff.com%2Fproducts%2Fadidas-virginia-adistar-jellyfish-by-pharrell-williams-frozen-green-kk2888%3Fvariant%3D55343030567253",
+        "price": "300€"
+      },
+      {
+        "name": "BSTN",
+        "url": "https://www.awin1.com/pclick.php?p=47004857736&a=737541&m=104979&clickref=KK2888",
+        "price": "300€"
       }
     ]
   },
@@ -600,6 +702,11 @@
       {
         "name": "Afew",
         "url": "https://assets.ikhnaie.link/click.html?wgcampaignid=1455575&wgprogramid=10319&clickref=CT8012-900&wgtarget=https://en.afew-store.com/products/air-jordan-11-retro-multi-color-varsity-royal-white-black",
+        "price": "210€"
+      },
+      {
+        "name": "Asphaltgold",
+        "url": "https://assets.ikhnaie.link/click.html?wgcampaignid=1455575&wgprogramid=300900&clickref=CT8012-900&wgtarget=https://www.asphaltgold.com/fr/products/nike-air-jordan-11-retro-og-space-jam-multicolor-varsity-royal-white-black",
         "price": "210€"
       }
     ],
@@ -712,6 +819,27 @@
       }
     ],
     "silhouette": "Air Jordan 10"
+  },
+  {
+    "id": "paisaboys-nike-sb-paul-rodriguez-air-zoom-low-what-the-paisaboys-iu7852-300",
+    "slug": "paisaboys-nike-sb-paul-rodriguez-air-zoom-low-what-the-paisaboys-iu7852-300",
+    "featured": false,
+    "year": 2026,
+    "sku": "IU7852-300",
+    "title": "PaisaBoys x Nike SB P-Rod 1 Air Zoom Low What The Paisaboys",
+    "brand": "Nike",
+    "date": "2026-12-12",
+    "date_display": "12 décembre 2026",
+    "price": 110,
+    "image_url": "/images/IU7852-300.webp",
+    "wtc_url": "https://www.whentocop.fr/drops/paisaboys-nike-sb-paul-rodriguez-air-zoom-low-what-the-paisaboys-iu7852-300",
+    "retailers": [
+      {
+        "name": "Nike SNKRS",
+        "url": "https://www.awin1.com/cread.php?awinmid=16328&awinaffid=737541&clickref=IU7852-300&ued=https%3A%2F%2Fwww.nike.com%2Ffr%2Flaunch%2Ft%2Fnike-sb-paul-rodriguez-zoom-air-low-paisaboys-imperial-blue-and-varsity-red-1",
+        "price": "110€"
+      }
+    ]
   },
   {
     "id": "nike-air-force-1-low-protro-lenticular-snakeskin-iv4920-001",
