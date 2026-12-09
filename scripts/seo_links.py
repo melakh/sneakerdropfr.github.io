@@ -341,7 +341,7 @@ def fix_product_offers():
 # --- Liens affiliés : uniquement les tiens (Awin 2855487) ou des liens directs vers le magasin ---
 MY_AWIN = "2855487"
 # Programmes Awin acceptés : awinmid -> domaine du magasin. Ajouter ici chaque nouvelle acceptation.
-AWIN_OK = {"104979": "bstn.com", "20964": "solebox.com", "122628": "snipes.com", "121522": "reebok"}
+AWIN_OK = {"104979": "bstn.com", "20964": "solebox.com", "122628": "snipes.com", "121522": "reebok", "86255": "salomon.com"}
 _TRACK = re.compile(r"^(utm_.*|cp|cjevent|cjdata|im_ref|irclickid|irgwc|awc|sv1|sv_.*|ranmid|raneaid|ransiteid|siteid|"
                     r"clickref|wgu|wgexpiry|sid|fbclid|gclid|_ga|mc_.*|irpid|sharedid|afsrc)$", re.I)
 try:
