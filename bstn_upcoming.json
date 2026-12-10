@@ -1,12 +1,12 @@
 [
   {
-    "nom": "Vans LX OLD SKOOL 36 PEARLIZED",
-    "marque": "Vans",
-    "prix": "129,99 €",
-    "image_url": "https://img.bstn.com/card-default/vans/vans-lx-old-skool-36-pearlized-vn000e8vizq1-0362265/VN000E8VIZQ1/VN000E8VIZQ1-03.jpg",
-    "lien_produit": "https://www.bstn.com/eu_fr/p/vans-lx-old-skool-36-pearlized-vn000e8vizq1-0362265",
-    "lien_affilie": "https://www.awin1.com/cread.php?awinmid=104979&awinaffid=2855487&p=https%3A%2F%2Fwww.bstn.com%2Feu_fr%2Fp%2Fvans-lx-old-skool-36-pearlized-vn000e8vizq1-0362265",
-    "date": "2026-12-10",
+    "nom": "Adidas ANTHONY EDWARDS 3 OMEN",
+    "marque": "Adidas",
+    "prix": "149,99 €",
+    "image_url": "https://img.bstn.com/card-default/adidas/adidas-anthony-edwards-3-omen-hp4712-0366817/HP4712/HP4712-03.jpg",
+    "lien_produit": "https://www.bstn.com/eu_fr/p/adidas-anthony-edwards-3-omen-hp4712-0366817",
+    "lien_affilie": "https://www.awin1.com/cread.php?awinmid=104979&awinaffid=2855487&p=https%3A%2F%2Fwww.bstn.com%2Feu_fr%2Fp%2Fadidas-anthony-edwards-3-omen-hp4712-0366817",
+    "date": "2026-12-11",
     "couleur": ""
   },
   {
@@ -40,6 +40,16 @@
     "couleur": ""
   },
   {
+    "nom": "Nike KD19 SE",
+    "marque": "Nike",
+    "prix": "159,99 €",
+    "image_url": "https://img.bstn.com/card-default/nike/nike-kd19-se-iz9936-001-0361050/IZ9936-001/IZ9936-001-03.jpg",
+    "lien_produit": "https://www.bstn.com/eu_fr/p/nike-kd19-se-iz9936-001-0361050",
+    "lien_affilie": "https://www.awin1.com/cread.php?awinmid=104979&awinaffid=2855487&p=https%3A%2F%2Fwww.bstn.com%2Feu_fr%2Fp%2Fnike-kd19-se-iz9936-001-0361050",
+    "date": "2026-12-11",
+    "couleur": ""
+  },
+  {
     "nom": "JORDAN 11 RETRO (TD) 'Space Jam'",
     "marque": "Jordan",
     "prix": "79,99 €",
@@ -60,13 +70,53 @@
     "couleur": ""
   },
   {
-    "nom": "Saucony x Westside Gunn GRID JAZZ 9",
-    "marque": "Saucony",
-    "prix": "239,99 €",
-    "image_url": "https://img.bstn.com/card-default/saucony/saucony-x-westside-gunn-grid-jazz-9-s71047-1-0368657/S71047-1/S71047-1-03.jpg",
-    "lien_produit": "",
-    "lien_affilie": "",
-    "date": "",
+    "nom": "Nike AIR FORCE 1 LOW PROTRO",
+    "marque": "Nike",
+    "prix": "149,99 €",
+    "image_url": "https://img.bstn.com/card-default/nike/nike-air-force-1-low-protro-iv4920-001-0360950/IV4920-001/IV4920-001-03.jpg",
+    "lien_produit": "https://www.bstn.com/eu_fr/p/nike-air-force-1-low-protro-iv4920-001-0360950",
+    "lien_affilie": "https://www.awin1.com/cread.php?awinmid=104979&awinaffid=2855487&p=https%3A%2F%2Fwww.bstn.com%2Feu_fr%2Fp%2Fnike-air-force-1-low-protro-iv4920-001-0360950",
+    "date": "2026-12-15",
+    "couleur": ""
+  },
+  {
+    "nom": "New Balance 1954R",
+    "marque": "New Balance",
+    "prix": "189,99 €",
+    "image_url": "https://img.bstn.com/card-default/new-balance/new-balance-1954r-u19545d7-0353247/U19545D7/U19545D7-03.jpg",
+    "lien_produit": "https://www.bstn.com/eu_fr/p/new-balance-1954r-u19545d7-0353247",
+    "lien_affilie": "https://www.awin1.com/cread.php?awinmid=104979&awinaffid=2855487&p=https%3A%2F%2Fwww.bstn.com%2Feu_fr%2Fp%2Fnew-balance-1954r-u19545d7-0353247",
+    "date": "2026-12-16",
+    "couleur": ""
+  },
+  {
+    "nom": "x ACTION BRONSON NEW BALANCE 2",
+    "marque": "New Balance",
+    "prix": "199,99 €",
+    "image_url": "https://img.bstn.com/card-default/new-balance/new-balance-action-bronson-x-new-balance-2-u28111iv-0359286/U28111IV/U28111IV-03.jpg",
+    "lien_produit": "https://www.bstn.com/eu_fr/p/new-balance-action-bronson-x-new-balance-2-u28111iv-0359286",
+    "lien_affilie": "https://www.awin1.com/cread.php?awinmid=104979&awinaffid=2855487&p=https%3A%2F%2Fwww.bstn.com%2Feu_fr%2Fp%2Fnew-balance-action-bronson-x-new-balance-2-u28111iv-0359286",
+    "date": "2026-12-16",
+    "couleur": ""
+  },
+  {
+    "nom": "Nike X LIL YACHTY AIR FORCE 1 MID",
+    "marque": "Nike",
+    "prix": "139,99 €",
+    "image_url": "https://img.bstn.com/card-default/nike/nike-x-lil-yachty-air-force-1-mid-iw9834-600-0368667/IW9834-600/IW9834-600-03.jpg",
+    "lien_produit": "https://www.bstn.com/eu_fr/r/nike-x-lil-yachty-air-force-1-mid-iw9834-600-0368667",
+    "lien_affilie": "https://www.awin1.com/cread.php?awinmid=104979&awinaffid=2855487&p=https%3A%2F%2Fwww.bstn.com%2Feu_fr%2Fr%2Fnike-x-lil-yachty-air-force-1-mid-iw9834-600-0368667",
+    "date": "2026-12-16",
+    "couleur": ""
+  },
+  {
+    "nom": "New Balance Made in UK 991V1 Luxe Leather",
+    "marque": "New Balance",
+    "prix": "269,99 €",
+    "image_url": "https://img.bstn.com/card-default/new-balance/new-balance-made-in-uk-991v1-luxe-leather-m991lk1-0353217/M991LK1/M991LK1-03.jpg",
+    "lien_produit": "https://www.bstn.com/eu_fr/p/new-balance-made-in-uk-991v1-luxe-leather-m991lk1-0353217",
+    "lien_affilie": "https://www.awin1.com/cread.php?awinmid=104979&awinaffid=2855487&p=https%3A%2F%2Fwww.bstn.com%2Feu_fr%2Fp%2Fnew-balance-made-in-uk-991v1-luxe-leather-m991lk1-0353217",
+    "date": "2026-12-17",
     "couleur": ""
   }
 ]
