@@ -53,6 +53,11 @@
           "name": "New Balance",
           "url": "https://newbalanceemea.pxf.io/c/2379306/2378056/29803?subId1=UGTR8N3&u=https%3A%2F%2Fwww.newbalance.fr%2Ffr%2Fpd%2Fgator-run%2FUGTRV1_LI-FTW-829515.html%23dwvar_UGTRV1__LI-FTW-829515_style%3DUGTR5TL%26dwvar_UGTRV1__LI-FTW-829515_width%3DD%26pid%3DUGTRV1_LI-FTW-829515%26quantity%3D1",
           "price": "140€"
+        },
+        {
+          "name": "BSTN",
+          "url": "https://www.awin1.com/pclick.php?p=47089022186&a=737541&m=104979&clickref=UGTR5TL",
+          "price": "140€"
         }
       ],
       "colorway": "Green"
@@ -267,6 +272,11 @@
         {
           "name": "Footshop",
           "url": "https://www.dpbolvw.net/click-100169928-13502434?url=https%3A%2F%2Fwww.footshop.eu%2Fen%2Fwomen-s-sneakers%2F578623-nike-ovolo-20-black-stealth.html%3Fsize%3D27",
+          "price": "180€"
+        },
+        {
+          "name": "Slam Jam",
+          "url": "https://www.dpbolvw.net/click-100169928-15439353?sid=IQ7315-001&url=https://slamjam.com/en-fr/products/nike-footwear-wmns-nike-ovolo-black-j380588",
           "price": "180€"
         }
       ],
@@ -574,6 +584,16 @@
           "name": "Slam Jam",
           "url": "https://www.dpbolvw.net/click-100169928-15439353?sid=U990BK7&url=https://slamjam.com/en-fr/products/new-balance-footwear-u990bk7-black-j373650",
           "price": "210€"
+        },
+        {
+          "name": "BSTN",
+          "url": "https://www.awin1.com/cread.php?awinmid=104979&awinaffid=2855487&clickref=U990BK7&ued=https%3A%2F%2Fwww.bstn.com%2Feu_fr%2Fp%2Fnew-balance-990v7-u990bk7-0365837",
+          "price": "210€"
+        },
+        {
+          "name": "END",
+          "url": "https://www.endclothing.com/en-eu/products/new-balance-new-balance-u990v7-sneaker-made-in-usa-u990bk7",
+          "price": "210€"
         }
       ],
       "colorway": "Black"
@@ -799,6 +819,11 @@
           "name": "END",
           "url": "https://www.endclothing.com/en-eu/products/air-jordan-11-retro-sneaker-ct8012-900",
           "price": "210€"
+        },
+        {
+          "name": "Slam Jam",
+          "url": "https://www.dpbolvw.net/click-100169928-15439353?sid=CT8012-900&url=https://slamjam.com/en-fr/products/nike-jordan-footwear-air-11-retro-multicolor-j369100",
+          "price": "210€"
         }
       ],
       "silhouette": "Air Jordan 11"
@@ -933,5 +958,5 @@
       ]
     }
   ],
-  "generated_at": "2026-12-10T01:05:52.059759Z"
+  "generated_at": "2026-12-11T01:06:02.217078Z"
 }
