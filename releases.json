@@ -986,6 +986,16 @@
         "name": "Afew",
         "url": "https://assets.ikhnaie.link/click.html?wgcampaignid=1455575&wgprogramid=10319&clickref=IV4920-001&wgtarget=https://en.afew-store.com/products/nike-air-force-1-low-protro-lenticular-black-multi-color",
         "price": "150€"
+      },
+      {
+        "name": "FootDistrict",
+        "url": "https://assets.ikhnaie.link/click.html?wgcampaignid=1455575&wgprogramid=11969&clickref=IV4920001&wgtarget=https://footdistrict.com/fr/products/nike-x-kobe-bryant-air-force-1-low-protro-lenticular-coals-snakeskin-iv4920-001",
+        "price": "150€"
+      },
+      {
+        "name": "BSTN",
+        "url": "https://www.awin1.com/cread.php?awinmid=104979&awinaffid=2855487&clickref=IV4920-001&ued=https%3A%2F%2Fwww.bstn.com%2Feu_fr%2Fp%2Fnike-air-force-1-low-protro-iv4920-001-0360950",
+        "price": "150€"
       }
     ],
     "silhouette": "Air Force 1"
@@ -1012,6 +1022,16 @@
       {
         "name": "Asphaltgold",
         "url": "https://assets.ikhnaie.link/click.html?wgcampaignid=1455575&wgprogramid=300900&clickref=M991LK1&wgtarget=https://www.asphaltgold.com/fr/products/new-balance-991-v1-made-in-england-luxe-suede-black-silver-golden-green",
+        "price": "270€"
+      },
+      {
+        "name": "BSTN",
+        "url": "https://www.awin1.com/cread.php?awinmid=104979&awinaffid=2855487&clickref=M991LK1&ued=https%3A%2F%2Fwww.bstn.com%2Feu_fr%2Fp%2Fnew-balance-made-in-uk-991v1-luxe-leather-m991lk1-0353217",
+        "price": "270€"
+      },
+      {
+        "name": "Offspring",
+        "url": "https://click.linksynergy.com/deeplink?id=Nt67yr1xdJU&mid=50689&murl=https://www.offspring.co.uk/view/product/offspring_catalog/2,20/3406458985&u1=M991LK1",
         "price": "270€"
       }
     ],
@@ -1129,7 +1149,13 @@
     "price": 180,
     "image_url": "/images/IU5238-700.webp",
     "wtc_url": "https://www.whentocop.fr/drops/cactus-plant-flea-market-nike-flea-1-barley-green-iu5238-700",
-    "retailers": [],
+    "retailers": [
+      {
+        "name": "Geturbrick",
+        "url": "https://geturbrick.com/products/nike-cpfm-flea-1-cactus-plant-flea-market-desert-moss-brown-basalt?variant=56225678524753&utm_source=whentocop&utm_medium=geturbrick-IU5238-700-wtc-tech",
+        "price": "690€"
+      }
+    ],
     "colorway": "Cactus/GREEN"
   },
   {
